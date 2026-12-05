@@ -1384,7 +1384,7 @@
    "cat": "autre",
    "fin": "2026-11-07T06:59:00+00:00",
    "date": "2026-10-17T08:55+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gemini",
@@ -1398,7 +1398,7 @@
    "fin": "2026-11-10T01:00:00+00:00",
    "date": "2026-10-20T21:22+00:00",
    "groupe": "HOUSE26LA-06",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gemini",
@@ -1412,7 +1412,7 @@
    "fin": "2026-11-10T01:00:00+00:00",
    "date": "2026-10-20T21:22+00:00",
    "groupe": "HOUSE26LA-06",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -1425,91 +1425,7 @@
    "cat": "autre",
    "fin": "2026-11-10T23:59:00+00:00",
    "date": "2026-10-21T03:11+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0x9fa7f98021a7ef9e452f621e20a210b085ad53777de1141e7c8b91be3d003fc7",
-   "slug": "XBTCUSDT-ABOVE-20261105",
-   "question": "Bitcoin (BTC) above on November 5 vs  — BTC above $72,000 / BTC at or below $72,000 (Bitcoin)",
-   "cote": "BTC above $72,000",
-   "idx": 0,
-   "prix": 0.9769,
-   "cat": "crypto",
-   "fin": "2026-11-05T21:00:00+00:00",
-   "date": "2026-11-03T20:02+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261105",
-   "dernier_essai": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0xe6a6756684c4e10b4cfbdce324bc8fa01113c7abef5a3bb45b49805731b4696e",
-   "slug": "XBTCUSDT-ABOVE-20261105",
-   "question": "Bitcoin (BTC) above on November 5 vs  — BTC above $82,000 / BTC at or below $82,000 (Bitcoin)",
-   "cote": "BTC at or below $82,000",
-   "idx": 1,
-   "prix": 0.9744,
-   "cat": "crypto",
-   "fin": "2026-11-05T21:00:00+00:00",
-   "date": "2026-11-04T07:01+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261105",
-   "dernier_essai": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0x531fa85659cb9048a9e4c45dfe5cc0587724abb9b129131ba680938e032cfeb9",
-   "slug": "L20621343",
-   "question": "Crvena Zvezda vs Inter Club d'Escaldes — Crvena Zvezda / Inter Club d'Escaldes (UEFA Conference League)",
-   "cote": "Crvena Zvezda",
-   "idx": 0,
-   "prix": 0.9794,
-   "cat": "foot",
-   "fin": "2026-11-05T21:45:00+00:00",
-   "date": "2026-11-04T07:01+00:00",
-   "groupe": "L20621343",
-   "dernier_essai": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0x9c188e5549cf34a874ddb233f0c63a21fcc0581c17d473f9efbc03d5c63f32a1",
-   "slug": "L20621343",
-   "question": "Crvena Zvezda vs Inter Club d'Escaldes — Inter Club d'Escaldes / Not Inter Club d'Escaldes (UEFA Conference League)",
-   "cote": "Not Inter Club d'Escaldes",
-   "idx": 1,
-   "prix": 0.9831,
-   "cat": "foot",
-   "fin": "2026-11-05T21:45:00+00:00",
-   "date": "2026-11-04T07:01+00:00",
-   "groupe": "L20621343",
-   "dernier_essai": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0xa392c56556a904f36b599431bf8a68f35dfda431bd446c20156e18343e33590f",
-   "slug": "XBTCUSDT-ABOVE-20261105",
-   "question": "Bitcoin (BTC) above on November 5 vs  — BTC above $74,000 / BTC at or below $74,000 (Bitcoin)",
-   "cote": "BTC above $74,000",
-   "idx": 0,
-   "prix": 0.9931,
-   "cat": "crypto",
-   "fin": "2026-11-05T21:00:00+00:00",
-   "date": "2026-11-04T15:13+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261105",
-   "dernier_essai": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0x8b3437827eb1fc15a66e9275eb8f4d69edfb0ab698db6c110ad97941edcc3fc4",
-   "slug": "XBTCUSDT-ABOVE-20261105",
-   "question": "Bitcoin (BTC) above on November 5 vs  — BTC above $84,000 / BTC at or below $84,000 (Bitcoin)",
-   "cote": "BTC at or below $84,000",
-   "idx": 1,
-   "prix": 0.9838,
-   "cat": "crypto",
-   "fin": "2026-11-05T21:00:00+00:00",
-   "date": "2026-11-04T15:13+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261105",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -1522,49 +1438,7 @@
    "cat": "politique",
    "fin": "2026-11-05T23:59:00+00:00",
    "date": "2026-11-04T21:32+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0x5fdc29ab4d79c4182d1249302de121596c0722ac8fedaec6131ac3f70e36883b",
-   "slug": "XBTCUSDT-ABOVE-20261105",
-   "question": "Bitcoin (BTC) above on November 5 vs  — BTC above $76,000 / BTC at or below $76,000 (Bitcoin)",
-   "cote": "BTC above $76,000",
-   "idx": 0,
-   "prix": 0.9919,
-   "cat": "crypto",
-   "fin": "2026-11-05T21:00:00+00:00",
-   "date": "2026-11-04T21:32+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261105",
-   "dernier_essai": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0x501074ca86a58712625e53a8f0a83fbf3a911415afa818140417e729e8cc7f95",
-   "slug": "XBTCUSDT-ABOVE-20261105",
-   "question": "Bitcoin (BTC) above on November 5 vs  — BTC above $86,000 / BTC at or below $86,000 (Bitcoin)",
-   "cote": "BTC at or below $86,000",
-   "idx": 1,
-   "prix": 0.9919,
-   "cat": "crypto",
-   "fin": "2026-11-05T21:00:00+00:00",
-   "date": "2026-11-04T21:32+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261105",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "sxbet",
-   "id": "0xacdadf9efa14836d559e2ca239a16a9c706b84a78be8f452ee528bdff0fe36f4",
-   "slug": "XBTCUSDT-ABOVE-20261105",
-   "question": "Bitcoin (BTC) above on November 5 vs  — BTC above $78,000 / BTC at or below $78,000 (Bitcoin)",
-   "cote": "BTC above $78,000",
-   "idx": 0,
-   "prix": 0.9781,
-   "cat": "crypto",
-   "fin": "2026-11-05T21:00:00+00:00",
-   "date": "2026-11-05T08:42+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261105",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -1578,7 +1452,7 @@
    "fin": "2026-11-26T15:00:00+00:00",
    "date": "2026-11-05T16:55+00:00",
    "groupe": "KXBTCPRICE-130000",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -1662,7 +1536,7 @@
    "fin": "2026-11-06T08:00:00+00:00",
    "date": "2026-11-06T02:53+00:00",
    "groupe": "BTC|2026-11-06T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -1676,7 +1550,7 @@
    "fin": "2026-11-06T08:00:00+00:00",
    "date": "2026-11-06T02:53+00:00",
    "groupe": "BTC|2026-11-06T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -1745,7 +1619,7 @@
    "cat": "autre",
    "fin": "2026-11-19T23:59:00+00:00",
    "date": "2026-11-06T17:19+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -1786,7 +1660,7 @@
    "cat": "politique",
    "fin": "2026-11-27T23:59:00+00:00",
    "date": "2026-11-07T02:07+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -1800,7 +1674,7 @@
    "fin": "2026-11-28T04:59:00+00:00",
    "date": "2026-11-07T08:24+00:00",
    "groupe": "KXVICTORIA3RD-26NOV28",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -1814,7 +1688,7 @@
    "fin": "2026-11-08T04:59:00+00:00",
    "date": "2026-11-07T15:06+00:00",
    "groupe": "435884",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -1828,7 +1702,7 @@
    "fin": "2026-11-08T04:59:00+00:00",
    "date": "2026-11-07T15:06+00:00",
    "groupe": "435884",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -1842,7 +1716,7 @@
    "fin": "2026-11-08T15:30:00+00:00",
    "date": "2026-11-07T19:26+00:00",
    "groupe": "1258225",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -1856,7 +1730,7 @@
    "fin": "2026-11-08T21:00:00+00:00",
    "date": "2026-11-07T19:26+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261108",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -1870,7 +1744,7 @@
    "fin": "2026-11-08T21:00:00+00:00",
    "date": "2026-11-07T19:26+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261108",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -1884,7 +1758,7 @@
    "fin": "2026-11-08T04:59:00+00:00",
    "date": "2026-11-07T22:59+00:00",
    "groupe": "435884",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -1898,7 +1772,7 @@
    "fin": "2026-11-08T15:30:00+00:00",
    "date": "2026-11-08T02:12+00:00",
    "groupe": "1258225",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -1912,7 +1786,7 @@
    "fin": "2026-11-08T08:00:00+00:00",
    "date": "2026-11-08T02:12+00:00",
    "groupe": "BTC|2026-11-08T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -1926,7 +1800,7 @@
    "fin": "2026-11-08T21:00:00+00:00",
    "date": "2026-11-08T02:12+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261108",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -1940,7 +1814,7 @@
    "fin": "2026-11-09T08:00:00+00:00",
    "date": "2026-11-08T09:03+00:00",
    "groupe": "BTC|2026-11-09T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -1954,7 +1828,7 @@
    "fin": "2026-11-09T08:00:00+00:00",
    "date": "2026-11-08T15:56+00:00",
    "groupe": "BTC|2026-11-09T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -1968,7 +1842,7 @@
    "fin": "2026-11-09T08:00:00+00:00",
    "date": "2026-11-08T15:56+00:00",
    "groupe": "BTC|2026-11-09T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gate",
@@ -1982,7 +1856,7 @@
    "fin": "2026-11-09T08:00:00+00:00",
    "date": "2026-11-08T15:56+00:00",
    "groupe": "BTC|2026-11-09T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -1995,7 +1869,7 @@
    "cat": "autre",
    "fin": "2026-11-12T07:59:00+00:00",
    "date": "2026-11-08T20:11+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2009,7 +1883,7 @@
    "fin": "2026-11-09T08:00:00+00:00",
    "date": "2026-11-08T20:11+00:00",
    "groupe": "BTC|2026-11-09T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2023,7 +1897,7 @@
    "fin": "2026-11-09T21:00:00+00:00",
    "date": "2026-11-08T20:11+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261109",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2037,7 +1911,7 @@
    "fin": "2026-11-09T21:00:00+00:00",
    "date": "2026-11-08T20:11+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261109",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2051,7 +1925,7 @@
    "fin": "2026-11-09T21:00:00+00:00",
    "date": "2026-11-08T20:11+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261109",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2079,7 +1953,7 @@
    "fin": "2026-11-10T21:00:00+00:00",
    "date": "2026-11-08T23:42+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261110",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2093,7 +1967,7 @@
    "fin": "2026-11-10T21:00:00+00:00",
    "date": "2026-11-08T23:42+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261110",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2121,7 +1995,7 @@
    "fin": "2026-11-09T08:00:00+00:00",
    "date": "2026-11-09T03:07+00:00",
    "groupe": "BTC|2026-11-09T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2149,7 +2023,7 @@
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-09T11:01+00:00",
    "groupe": "637442",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -2163,7 +2037,7 @@
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-09T11:01+00:00",
    "groupe": "637442",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -2176,7 +2050,7 @@
    "cat": "autre",
    "fin": "2026-11-10T23:59:00+00:00",
    "date": "2026-11-09T11:01+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gemini",
@@ -2190,7 +2064,7 @@
    "fin": "2026-11-10T01:00:00+00:00",
    "date": "2026-11-09T11:01+00:00",
    "groupe": "HOUSE26LA-06",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gate",
@@ -2204,7 +2078,7 @@
    "fin": "2026-11-10T08:00:00+00:00",
    "date": "2026-11-09T11:01+00:00",
    "groupe": "BTC|2026-11-10T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2259,7 +2133,7 @@
    "cat": "autre",
    "fin": "2026-11-30T12:59:00+00:00",
    "date": "2026-11-09T21:28+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2287,7 +2161,7 @@
    "fin": "2026-11-11T21:00:00+00:00",
    "date": "2026-11-09T21:28+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261111",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -2300,7 +2174,7 @@
    "cat": "autre",
    "fin": "2026-11-30T23:59:00+00:00",
    "date": "2026-11-10T03:54+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -2313,7 +2187,7 @@
    "cat": "autre",
    "fin": "2026-11-30T23:59:00+00:00",
    "date": "2026-11-10T03:54+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2327,7 +2201,7 @@
    "fin": "2026-11-10T08:00:00+00:00",
    "date": "2026-11-10T03:54+00:00",
    "groupe": "BTC|2026-11-10T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2341,7 +2215,7 @@
    "fin": "2026-11-10T08:00:00+00:00",
    "date": "2026-11-10T03:54+00:00",
    "groupe": "BTC|2026-11-10T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2355,7 +2229,7 @@
    "fin": "2026-11-12T21:00:00+00:00",
    "date": "2026-11-10T03:54+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261112",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2369,7 +2243,7 @@
    "fin": "2026-11-12T21:00:00+00:00",
    "date": "2026-11-10T03:54+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261112",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -2383,7 +2257,7 @@
    "fin": "2026-12-01T04:59:59+00:00",
    "date": "2026-11-10T12:00+00:00",
    "groupe": "KXRAINPHXM-26NOV",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -2397,7 +2271,7 @@
    "fin": "2026-12-01T05:00:00+00:00",
    "date": "2026-11-10T12:00+00:00",
    "groupe": "KXBTCMAX100-26",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -2410,7 +2284,7 @@
    "cat": "autre",
    "fin": "2026-12-01T07:59:00+00:00",
    "date": "2026-11-10T12:00+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2424,7 +2298,7 @@
    "fin": "2026-11-10T22:00:00+00:00",
    "date": "2026-11-10T12:00+00:00",
    "groupe": "L20791044",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2438,7 +2312,7 @@
    "fin": "2026-11-12T23:00:00+00:00",
    "date": "2026-11-10T12:00+00:00",
    "groupe": "L20420815",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2452,7 +2326,7 @@
    "fin": "2026-11-11T21:00:00+00:00",
    "date": "2026-11-10T19:21+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261111",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2466,7 +2340,7 @@
    "fin": "2026-11-12T21:00:00+00:00",
    "date": "2026-11-10T19:21+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261112",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2480,7 +2354,7 @@
    "fin": "2026-11-12T21:00:00+00:00",
    "date": "2026-11-10T19:21+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261112",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -2493,7 +2367,7 @@
    "cat": "politique",
    "fin": "2026-12-01T22:59:00+00:00",
    "date": "2026-11-11T06:18+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -2506,7 +2380,7 @@
    "cat": "autre",
    "fin": "2026-12-01T23:59:00+00:00",
    "date": "2026-11-11T06:18+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2520,7 +2394,7 @@
    "fin": "2026-11-12T21:00:00+00:00",
    "date": "2026-11-11T06:18+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261112",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2534,7 +2408,7 @@
    "fin": "2026-11-13T23:00:00+00:00",
    "date": "2026-11-11T06:18+00:00",
    "groupe": "L20376856",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2548,7 +2422,7 @@
    "fin": "2026-11-12T08:00:00+00:00",
    "date": "2026-11-11T14:26+00:00",
    "groupe": "BTC|2026-11-12T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2562,7 +2436,7 @@
    "fin": "2026-11-12T08:00:00+00:00",
    "date": "2026-11-11T14:26+00:00",
    "groupe": "BTC|2026-11-12T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2576,7 +2450,7 @@
    "fin": "2026-11-12T08:00:00+00:00",
    "date": "2026-11-11T14:26+00:00",
    "groupe": "BTC|2026-11-12T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2590,7 +2464,7 @@
    "fin": "2026-11-11T21:00:00+00:00",
    "date": "2026-11-11T14:26+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261111",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2604,7 +2478,7 @@
    "fin": "2026-11-12T19:00:00+00:00",
    "date": "2026-11-11T14:26+00:00",
    "groupe": "L20400015",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -2617,7 +2491,7 @@
    "cat": "autre",
    "fin": "2026-11-30T23:59:00+00:00",
    "date": "2026-11-11T21:37+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2631,7 +2505,7 @@
    "fin": "2026-11-12T08:00:00+00:00",
    "date": "2026-11-11T21:37+00:00",
    "groupe": "BTC|2026-11-12T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2645,7 +2519,7 @@
    "fin": "2026-11-12T21:00:00+00:00",
    "date": "2026-11-11T21:37+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261112",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2771,7 +2645,7 @@
    "fin": "2026-11-13T08:00:00+00:00",
    "date": "2026-11-12T23:52+00:00",
    "groupe": "BTC|2026-11-13T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2799,7 +2673,7 @@
    "fin": "2026-11-13T08:00:00+00:00",
    "date": "2026-11-13T03:45+00:00",
    "groupe": "BTC|2026-11-13T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2869,7 +2743,7 @@
    "fin": "2026-11-13T21:00:00+00:00",
    "date": "2026-11-13T11:41+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261113",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2883,7 +2757,7 @@
    "fin": "2026-11-14T08:00:00+00:00",
    "date": "2026-11-13T18:53+00:00",
    "groupe": "BTC|2026-11-14T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2897,7 +2771,7 @@
    "fin": "2026-11-14T08:00:00+00:00",
    "date": "2026-11-13T18:53+00:00",
    "groupe": "BTC|2026-11-14T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2911,7 +2785,7 @@
    "fin": "2026-11-14T21:00:00+00:00",
    "date": "2026-11-13T18:53+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261114",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2925,7 +2799,7 @@
    "fin": "2026-11-14T21:00:00+00:00",
    "date": "2026-11-14T06:24+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261114",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2939,7 +2813,7 @@
    "fin": "2026-11-14T23:00:00+00:00",
    "date": "2026-11-14T06:24+00:00",
    "groupe": "L20817131",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -2953,7 +2827,7 @@
    "fin": "2026-11-15T08:00:00+00:00",
    "date": "2026-11-14T13:50+00:00",
    "groupe": "BTC|2026-11-15T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2967,7 +2841,7 @@
    "fin": "2026-11-14T21:00:00+00:00",
    "date": "2026-11-14T13:50+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261114",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2981,7 +2855,7 @@
    "fin": "2026-11-15T21:00:00+00:00",
    "date": "2026-11-14T22:58+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261115",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -2995,7 +2869,7 @@
    "fin": "2026-11-15T21:00:00+00:00",
    "date": "2026-11-14T22:58+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261115",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -3021,7 +2895,7 @@
    "fin": "2026-11-15T08:00:00+00:00",
    "date": "2026-11-15T02:27+00:00",
    "groupe": "BTC|2026-11-15T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3035,7 +2909,7 @@
    "fin": "2026-11-15T08:00:00+00:00",
    "date": "2026-11-15T02:27+00:00",
    "groupe": "BTC|2026-11-15T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3049,7 +2923,7 @@
    "fin": "2026-11-15T08:00:00+00:00",
    "date": "2026-11-15T02:27+00:00",
    "groupe": "BTC|2026-11-15T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3063,7 +2937,7 @@
    "fin": "2026-11-15T08:00:00+00:00",
    "date": "2026-11-15T02:27+00:00",
    "groupe": "BTC|2026-11-15T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gate",
@@ -3077,7 +2951,7 @@
    "fin": "2026-11-16T08:00:00+00:00",
    "date": "2026-11-15T09:50+00:00",
    "groupe": "BTC|2026-11-16T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gate",
@@ -3091,7 +2965,7 @@
    "fin": "2026-11-16T08:00:00+00:00",
    "date": "2026-11-15T09:50+00:00",
    "groupe": "BTC|2026-11-16T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "futuur",
@@ -3117,7 +2991,7 @@
    "fin": "2026-11-16T08:00:00+00:00",
    "date": "2026-11-15T16:40+00:00",
    "groupe": "BTC|2026-11-16T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3131,7 +3005,7 @@
    "fin": "2026-11-16T08:00:00+00:00",
    "date": "2026-11-15T16:40+00:00",
    "groupe": "BTC|2026-11-16T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3145,7 +3019,7 @@
    "fin": "2026-11-16T21:00:00+00:00",
    "date": "2026-11-15T16:40+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261116",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3159,7 +3033,7 @@
    "fin": "2026-11-16T21:00:00+00:00",
    "date": "2026-11-15T16:40+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261116",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -3185,7 +3059,7 @@
    "fin": "2026-11-16T19:00:00+00:00",
    "date": "2026-11-15T21:25+00:00",
    "groupe": "L20817156",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3231,19 +3105,6 @@
   },
   {
    "site": "kalshi",
-   "id": "KXEOWEEK-26NOV21-3",
-   "slug": "kxeoweek-26nov21-3",
-   "question": "Will the President sign more than 3 Executive Orders between Nov 15, 2026 and Nov 21, 2026? — Above 3",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.975,
-   "cat": "politique",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-11-16T08:17+00:00",
-   "groupe": "KXEOWEEK-26NOV21"
-  },
-  {
-   "site": "kalshi",
    "id": "KXATP-26FINALS-JOD",
    "slug": "kxatp-26finals-jod",
    "question": "Nitto ATP Singles Finals: Rafael Jodar wins — Rafael Jodar",
@@ -3267,7 +3128,7 @@
    "fin": "2026-11-17T06:00:00+00:00",
    "date": "2026-11-16T08:17+00:00",
    "groupe": "NFL-2611151800-MIN-GB-PPRYDS",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3310,19 +3171,6 @@
    "date": "2026-11-16T08:17+00:00",
    "groupe": "L20817192",
    "dernier_essai": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXEOWEEK-26NOV21-4",
-   "slug": "kxeoweek-26nov21-4",
-   "question": "Will the President sign more than 4 Executive Orders between Nov 15, 2026 and Nov 21, 2026? — Above 4",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.975,
-   "cat": "politique",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-11-16T18:41+00:00",
-   "groupe": "KXEOWEEK-26NOV21"
   },
   {
    "site": "kalshi",
@@ -3388,7 +3236,7 @@
    "fin": "2026-11-17T08:00:00+00:00",
    "date": "2026-11-16T18:41+00:00",
    "groupe": "BTC|2026-11-17T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3402,7 +3250,7 @@
    "fin": "2026-11-17T08:00:00+00:00",
    "date": "2026-11-16T18:41+00:00",
    "groupe": "BTC|2026-11-17T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3416,7 +3264,7 @@
    "fin": "2026-11-17T08:00:00+00:00",
    "date": "2026-11-16T18:41+00:00",
    "groupe": "BTC|2026-11-17T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3472,7 +3320,7 @@
    "fin": "2026-11-30T05:00:00+00:00",
    "date": "2026-11-17T10:44+00:00",
    "groupe": "NCAAM-2611150000-ULL-UNCW-M",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3486,7 +3334,7 @@
    "fin": "2026-11-18T08:00:00+00:00",
    "date": "2026-11-17T10:44+00:00",
    "groupe": "BTC|2026-11-18T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3500,7 +3348,7 @@
    "fin": "2026-11-18T08:00:00+00:00",
    "date": "2026-11-17T10:44+00:00",
    "groupe": "BTC|2026-11-18T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3514,48 +3362,6 @@
    "fin": "2026-11-18T21:00:00+00:00",
    "date": "2026-11-17T10:44+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261118",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXWMTCC-26DEC05-T121.5",
-   "slug": "kxwmtcc-26dec05-t121.5",
-   "question": "Will Walmart Credit Card Spend for November 2026 be above 121.5 ? — Above 121.5",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.98,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-17T19:27+00:00",
-   "groupe": "KXWMTCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXUALCC-26DEC05-T92",
-   "slug": "kxualcc-26dec05-t92",
-   "question": "Will United Airlines Credit Card Spend for November 2026 be above 92 ? — Above 92",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.98,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-17T19:27+00:00",
-   "groupe": "KXUALCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXSHELCC-26DEC05-T81.5",
-   "slug": "kxshelcc-26dec05-t81.5",
-   "question": "Will Shell Credit Card Spend for November 2026 be above 81.5 ? — Above 81.5",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.98,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-17T19:27+00:00",
-   "groupe": "KXSHELCC-26DEC05",
    "dernier_essai": "2026-12-05T14:46+00:00"
   },
   {
@@ -3583,7 +3389,7 @@
    "fin": "2026-11-18T08:00:00+00:00",
    "date": "2026-11-17T19:27+00:00",
    "groupe": "BTC|2026-11-18T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3597,7 +3403,7 @@
    "fin": "2026-11-18T08:00:00+00:00",
    "date": "2026-11-17T19:27+00:00",
    "groupe": "BTC|2026-11-18T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3657,34 +3463,6 @@
   },
   {
    "site": "kalshi",
-   "id": "KXDLTRCC-26DEC05-T108.5",
-   "slug": "kxdltrcc-26dec05-t108.5",
-   "question": "Will Dollar Tree Credit Card Spend for November 2026 be above 108.5? — Above 108.5",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-18T01:48+00:00",
-   "groupe": "KXDLTRCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXASOCC-26DEC05-T75",
-   "slug": "kxasocc-26dec05-t75",
-   "question": "Will Academy Sports + Outdoors Credit Card Spend for November 2026 be above 75? — Above 75",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-18T01:48+00:00",
-   "groupe": "KXASOCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
    "id": "KXAFRMCC-26DEC05-T110",
    "slug": "kxafrmcc-26dec05-t110",
    "question": "Will Affirm Credit Card Spend for November 2026 be above 110 ? — Above 110",
@@ -3695,33 +3473,7 @@
    "fin": "2026-12-05T04:59:00+00:00",
    "date": "2026-11-18T01:48+00:00",
    "groupe": "KXAFRMCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXBIGSKYOPEN-27-29NOV26",
-   "slug": "kxbigskyopen-27-29nov26",
-   "question": "Will Big Sky open before Nov 29, 2026? — Before Nov 29, 2026",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.975,
-   "cat": "autre",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-11-18T01:48+00:00",
-   "groupe": "KXBIGSKYOPEN-27"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXASPENMTNOPEN-27-29NOV26",
-   "slug": "kxaspenmtnopen-27-29nov26",
-   "question": "Will Aspen Mountain open before Nov 29, 2026? — Before Nov 29, 2026",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-11-18T01:48+00:00",
-   "groupe": "KXASPENMTNOPEN-27"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -3804,34 +3556,6 @@
   },
   {
    "site": "kalshi",
-   "id": "KXLUVCC-26DEC05-T92",
-   "slug": "kxluvcc-26dec05-t92",
-   "question": "Will Southwest Airlines Credit Card Spend for November 2026 be above 92 ? — Above 92",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-18T18:11+00:00",
-   "groupe": "KXLUVCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXCBRLCC-26DEC05-T108.5",
-   "slug": "kxcbrlcc-26dec05-t108.5",
-   "question": "Will Cracker Barrel Credit Card Spend for November 2026 be above 108.5? — Above 108.5",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.98,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-18T18:11+00:00",
-   "groupe": "KXCBRLCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
    "id": "KXPGATOUR-THRC26-WGOR",
    "slug": "kxpgatour-thrc26-wgor",
    "question": "The RSM Classic: Will Gordon wins — Will Gordon",
@@ -3893,7 +3617,7 @@
    "cat": "politique",
    "fin": "2026-11-19T22:59:00+00:00",
    "date": "2026-11-18T18:11+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -3907,7 +3631,7 @@
    "fin": "2026-11-19T08:00:00+00:00",
    "date": "2026-11-18T18:11+00:00",
    "groupe": "BTC|2026-11-19T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gate",
@@ -3921,7 +3645,7 @@
    "fin": "2026-11-19T08:00:00+00:00",
    "date": "2026-11-18T18:11+00:00",
    "groupe": "BTC|2026-11-19T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -4015,89 +3739,6 @@
    "fin": "2026-12-09T23:59:00+00:00",
    "date": "2026-11-19T07:47+00:00",
    "groupe": "770450"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXWMTCC-26DEC05-T126",
-   "slug": "kxwmtcc-26dec05-t126",
-   "question": "Will Walmart Credit Card Spend for November 2026 be above 126 ? — Above 126",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-19T07:47+00:00",
-   "groupe": "KXWMTCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXULTACC-26DEC05-T103.5",
-   "slug": "kxultacc-26dec05-t103.5",
-   "question": "Will Ulta Credit Card Spend for November 2026 be above 103.5 ? — Above 103.5",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.975,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-19T07:47+00:00",
-   "groupe": "KXULTACC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXSHELCC-26DEC05-T123.5",
-   "slug": "kxshelcc-26dec05-t123.5",
-   "question": "Will Shell Credit Card Spend for November 2026 be above 123.5 ? — Above 123.5",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-19T07:47+00:00",
-   "groupe": "KXSHELCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXSHELCC-26DEC05-T121.5",
-   "slug": "kxshelcc-26dec05-t121.5",
-   "question": "Will Shell Credit Card Spend for November 2026 be above 121.5 ? — Above 121.5",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-19T07:47+00:00",
-   "groupe": "KXSHELCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXSHELCC-26DEC05-T119",
-   "slug": "kxshelcc-26dec05-t119",
-   "question": "Will Shell Credit Card Spend for November 2026 be above 119 ? — Above 119",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.975,
-   "cat": "autre",
-   "fin": "2026-12-05T04:59:00+00:00",
-   "date": "2026-11-19T07:47+00:00",
-   "groupe": "KXSHELCC-26DEC05",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXUFCMOV-26NOV21CANALI-DRAW",
-   "slug": "kxufcmov-26nov21canali-draw",
-   "question": "Fight ends in a draw/no contest? — Draw/No Contest",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.98,
-   "cat": "combat",
-   "fin": "2026-12-05T18:00:00+00:00",
-   "date": "2026-11-19T07:47+00:00",
-   "groupe": "KXUFCMOV-26NOV21CANALI"
   },
   {
    "site": "kalshi",
@@ -4255,45 +3896,6 @@
    "fin": "2026-12-10T04:59:00+00:00",
    "date": "2026-11-19T16:53+00:00",
    "groupe": "1034268"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXSTEAMBOATOPEN-27-29NOV26",
-   "slug": "kxsteamboatopen-27-29nov26",
-   "question": "Will Steamboat open before Nov 29, 2026? — Before Nov 29, 2026",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.985,
-   "cat": "autre",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-11-19T16:53+00:00",
-   "groupe": "KXSTEAMBOATOPEN-27"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXSNOWBIRDOPEN-27-29NOV26",
-   "slug": "kxsnowbirdopen-27-29nov26",
-   "question": "Will Snowbird open before Nov 29, 2026? — Before Nov 29, 2026",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.985,
-   "cat": "météo",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-11-19T16:53+00:00",
-   "groupe": "KXSNOWBIRDOPEN-27"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXUFCMOV-26NOV21GAZTEI-TEISUB",
-   "slug": "kxufcmov-26nov21gaztei-teisub",
-   "question": "Tallison Teixeira wins by Submission? — Tallison Teixeira by Submission",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.98,
-   "cat": "combat",
-   "fin": "2026-12-05T16:30:00+00:00",
-   "date": "2026-11-19T16:53+00:00",
-   "groupe": "KXUFCMOV-26NOV21GAZTEI"
   },
   {
    "site": "kalshi",
@@ -4804,32 +4406,6 @@
   },
   {
    "site": "kalshi",
-   "id": "KXUFCMOV-26NOV21STEVAL-VALSUB",
-   "slug": "kxufcmov-26nov21steval-valsub",
-   "question": "Kevin Vallejos wins by Submission? — Kevin Vallejos by Submission",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.975,
-   "cat": "combat",
-   "fin": "2026-12-05T19:30:00+00:00",
-   "date": "2026-11-20T12:55+00:00",
-   "groupe": "KXUFCMOV-26NOV21STEVAL"
-  },
-  {
-   "site": "kalshi",
-   "id": "KXUFCMOV-26NOV21PROSTI-STISUB",
-   "slug": "kxufcmov-26nov21prosti-stisub",
-   "question": "Navajo Stirling wins by Submission? — Navajo Stirling by Submission",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.975,
-   "cat": "combat",
-   "fin": "2026-12-05T20:00:00+00:00",
-   "date": "2026-11-20T12:55+00:00",
-   "groupe": "KXUFCMOV-26NOV21PROSTI"
-  },
-  {
-   "site": "kalshi",
    "id": "KXPGATOUR-THRC26-MWAL",
    "slug": "kxpgatour-thrc26-mwal",
    "question": "The RSM Classic: Matt Wallace wins — Matt Wallace",
@@ -4931,7 +4507,7 @@
    "fin": "2026-11-21T08:00:00+00:00",
    "date": "2026-11-20T12:55+00:00",
    "groupe": "BTC|2026-11-21T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -5166,7 +4742,7 @@
    "fin": "2026-11-21T08:00:00+00:00",
    "date": "2026-11-21T02:01+00:00",
    "groupe": "BTC|2026-11-21T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -5442,7 +5018,7 @@
    "fin": "2026-11-22T21:00:00+00:00",
    "date": "2026-11-21T22:01+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261122",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -5456,7 +5032,7 @@
    "fin": "2026-11-22T21:00:00+00:00",
    "date": "2026-11-21T22:01+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261122",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -5470,7 +5046,7 @@
    "fin": "2026-11-22T21:00:00+00:00",
    "date": "2026-11-21T22:01+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261122",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -5575,7 +5151,7 @@
    "fin": "2026-11-22T08:00:00+00:00",
    "date": "2026-11-22T02:03+00:00",
    "groupe": "BTC|2026-11-22T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -5589,7 +5165,7 @@
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-22T09:38+00:00",
    "groupe": "1232497",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -5863,7 +5439,7 @@
    "fin": "2026-11-24T06:00:00+00:00",
    "date": "2026-11-22T22:43+00:00",
    "groupe": "NFL-2611221800-ARI-KC-PPYDS",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -5877,7 +5453,7 @@
    "fin": "2026-11-23T08:00:00+00:00",
    "date": "2026-11-22T22:43+00:00",
    "groupe": "BTC|2026-11-23T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -5891,7 +5467,7 @@
    "fin": "2026-11-23T08:00:00+00:00",
    "date": "2026-11-22T22:43+00:00",
    "groupe": "BTC|2026-11-23T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -5905,7 +5481,7 @@
    "fin": "2026-11-23T08:00:00+00:00",
    "date": "2026-11-22T22:43+00:00",
    "groupe": "BTC|2026-11-23T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -5919,7 +5495,7 @@
    "fin": "2026-11-23T21:00:00+00:00",
    "date": "2026-11-22T22:43+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261123",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -5933,7 +5509,7 @@
    "fin": "2026-11-23T21:00:00+00:00",
    "date": "2026-11-22T22:43+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261123",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -5947,7 +5523,7 @@
    "fin": "2026-11-23T21:00:00+00:00",
    "date": "2026-11-22T22:43+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261123",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -6208,7 +5784,7 @@
    "fin": "2026-11-23T21:00:00+00:00",
    "date": "2026-11-23T12:33+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261123",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -6854,7 +6430,7 @@
    "cat": "autre",
    "fin": "2026-12-01T07:59:00+00:00",
    "date": "2026-11-25T22:50+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -6894,7 +6470,7 @@
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-26T04:42+00:00",
    "groupe": "1159373",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -7246,7 +6822,7 @@
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-27T05:07+00:00",
    "groupe": "1159373",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -7557,7 +7133,7 @@
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-27T23:32+00:00",
    "groupe": "1178460",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -7571,7 +7147,7 @@
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-27T23:32+00:00",
    "groupe": "1178460",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -7585,7 +7161,7 @@
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-27T23:32+00:00",
    "groupe": "1178460",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -7677,7 +7253,7 @@
    "fin": "2026-11-28T08:00:00+00:00",
    "date": "2026-11-27T23:32+00:00",
    "groupe": "BTC|2026-11-28T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -7691,7 +7267,7 @@
    "fin": "2026-11-28T08:00:00+00:00",
    "date": "2026-11-27T23:32+00:00",
    "groupe": "BTC|2026-11-28T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -7849,7 +7425,7 @@
    "cat": "basket",
    "fin": "2026-11-28T22:00:00+00:00",
    "date": "2026-11-28T04:53+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "espn",
@@ -7862,7 +7438,7 @@
    "cat": "basket",
    "fin": "2026-11-28T23:00:00+00:00",
    "date": "2026-11-28T04:53+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "okx",
@@ -7876,7 +7452,7 @@
    "fin": "2026-11-28T08:00:00+00:00",
    "date": "2026-11-28T04:53+00:00",
    "groupe": "BTC|2026-11-28T08",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket_us",
@@ -7966,7 +7542,7 @@
    "cat": "autre",
    "fin": "2026-11-29T22:00:00+00:00",
    "date": "2026-11-28T13:52+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -7980,7 +7556,7 @@
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-28T21:31+00:00",
    "groupe": "96786",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -7994,7 +7570,7 @@
    "fin": "2026-11-29T04:59:00+00:00",
    "date": "2026-11-28T21:31+00:00",
    "groupe": "96786",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "kalshi",
@@ -8099,7 +7675,7 @@
    "fin": "2026-11-29T08:00:00+00:00",
    "date": "2026-11-28T21:31+00:00",
    "groupe": "BTC|2026-11-29T08",
-   "dernier_essai": "2026-12-05T05:47+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -8231,7 +7807,7 @@
    "fin": "2026-11-30T04:59:00+00:00",
    "date": "2026-11-29T11:00+00:00",
    "groupe": "1231990",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -8466,7 +8042,7 @@
    "fin": "2026-11-30T21:00:00+00:00",
    "date": "2026-11-29T19:06+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261130",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -8480,7 +8056,7 @@
    "fin": "2026-11-30T21:00:00+00:00",
    "date": "2026-11-29T19:06+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261130",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -8597,7 +8173,7 @@
    "cat": "autre",
    "fin": "2026-12-01T07:59:00+00:00",
    "date": "2026-11-30T10:14+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -8623,7 +8199,7 @@
    "fin": "2026-12-01T09:25:00+00:00",
    "date": "2026-11-30T10:14+00:00",
    "groupe": "NFL-2611292125-SEA-SF-PPYDS",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gemini",
@@ -8663,7 +8239,7 @@
    "fin": "2026-11-30T21:00:00+00:00",
    "date": "2026-11-30T10:14+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261130",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -8677,7 +8253,7 @@
    "fin": "2026-11-30T21:00:00+00:00",
    "date": "2026-11-30T10:14+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261130",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -8968,7 +8544,7 @@
    "fin": "2026-12-02T21:00:00+00:00",
    "date": "2026-11-30T23:27+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261202",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -8982,7 +8558,7 @@
    "fin": "2026-12-02T21:00:00+00:00",
    "date": "2026-11-30T23:27+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261202",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket_us",
@@ -9229,7 +8805,7 @@
    "fin": "2026-12-02T21:00:00+00:00",
    "date": "2026-12-01T12:02+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261202",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -9243,7 +8819,7 @@
    "fin": "2026-12-02T21:00:00+00:00",
    "date": "2026-12-01T12:02+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261202",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9257,7 +8833,7 @@
    "fin": "2026-12-03T04:59:00+00:00",
    "date": "2026-12-02T10:35+00:00",
    "groupe": "711714",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9480,7 +9056,7 @@
    "fin": "2026-12-03T13:00:00+00:00",
    "date": "2026-12-03T12:56+00:00",
    "groupe": "1494804",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9494,7 +9070,7 @@
    "fin": "2026-12-03T17:00:00+00:00",
    "date": "2026-12-03T12:56+00:00",
    "groupe": "1497870",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9508,7 +9084,7 @@
    "fin": "2026-12-05T04:59:00+00:00",
    "date": "2026-12-03T12:56+00:00",
    "groupe": "1455196",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9872,7 +9448,7 @@
    "fin": "2026-12-04T21:00:00+00:00",
    "date": "2026-12-03T12:56+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261204",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9886,7 +9462,7 @@
    "fin": "2026-12-04T12:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "1493482",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9900,7 +9476,7 @@
    "fin": "2026-12-04T12:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "1493483",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9914,7 +9490,7 @@
    "fin": "2026-12-04T12:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "1493914",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9928,7 +9504,7 @@
    "fin": "2026-12-04T12:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "1494391",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9942,7 +9518,7 @@
    "fin": "2026-12-04T12:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "1493481",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -9956,33 +9532,7 @@
    "fin": "2026-12-05T04:59:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "711714",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7478077",
-   "slug": "elon-musk-of-tweets-december-3-december-5-2026-190-214",
-   "question": "Will Elon Musk post 190-214 tweets from December 3 to December 5, 2026?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9985,
-   "cat": "tweets",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-04T08:17+00:00",
-   "groupe": "1484805"
-  },
-  {
-   "site": "polymarket",
-   "id": "7478076",
-   "slug": "elon-musk-of-tweets-december-3-december-5-2026-165-189",
-   "question": "Will Elon Musk post 165-189 tweets from December 3 to December 5, 2026?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9925,
-   "cat": "tweets",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-04T08:17+00:00",
-   "groupe": "1484805"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10268,7 +9818,7 @@
    "cat": "autre",
    "fin": "2026-12-05T02:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "manifold",
@@ -10436,7 +9986,7 @@
    "fin": "2026-12-04T21:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261204",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -10450,7 +10000,7 @@
    "fin": "2026-12-04T21:00:00+00:00",
    "date": "2026-12-04T08:17+00:00",
    "groupe": "XBTCUSDT-ABOVE-20261204",
-   "dernier_essai": "2026-12-04T23:58+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10464,7 +10014,7 @@
    "fin": "2026-12-05T05:00:00+00:00",
    "date": "2026-12-04T17:03+00:00",
    "groupe": "1504388",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10478,7 +10028,7 @@
    "fin": "2026-12-05T05:00:00+00:00",
    "date": "2026-12-04T17:03+00:00",
    "groupe": "1504388",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10492,7 +10042,7 @@
    "fin": "2026-12-05T05:00:00+00:00",
    "date": "2026-12-04T17:03+00:00",
    "groupe": "1504389",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10506,7 +10056,7 @@
    "fin": "2026-12-05T05:00:00+00:00",
    "date": "2026-12-04T17:03+00:00",
    "groupe": "1504389",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10520,20 +10070,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-04T17:03+00:00",
    "groupe": "1499025",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7478075",
-   "slug": "elon-musk-of-tweets-december-3-december-5-2026-140-164",
-   "question": "Will Elon Musk post 140-164 tweets from December 3 to December 5, 2026?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.986,
-   "cat": "tweets",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-04T17:03+00:00",
-   "groupe": "1484805"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10870,7 +10407,8 @@
    "cat": "crypto",
    "fin": "2026-12-05T21:00:00+00:00",
    "date": "2026-12-04T17:03+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261205"
+   "groupe": "XBTCUSDT-ABOVE-20261205",
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -10883,7 +10421,8 @@
    "cat": "crypto",
    "fin": "2026-12-05T21:00:00+00:00",
    "date": "2026-12-04T17:03+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261205"
+   "groupe": "XBTCUSDT-ABOVE-20261205",
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "delta_monde",
@@ -10923,7 +10462,7 @@
    "fin": "2026-12-05T04:00:00+00:00",
    "date": "2026-12-04T23:58+00:00",
    "groupe": "1504179",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10937,7 +10476,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-04T23:58+00:00",
    "groupe": "1499042",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -10951,20 +10490,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-04T23:58+00:00",
    "groupe": "1499045",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7478071",
-   "slug": "elon-musk-of-tweets-december-3-december-5-2026-40-64",
-   "question": "Will Elon Musk post 40-64 tweets from December 3 to December 5, 2026?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9985,
-   "cat": "tweets",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-04T23:58+00:00",
-   "groupe": "1484805"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -11289,7 +10815,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
    "groupe": "1498974",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -11303,7 +10829,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
    "groupe": "1498980",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -11317,7 +10843,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
    "groupe": "1498979",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -11331,7 +10857,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
    "groupe": "1498980",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -11345,142 +10871,7 @@
    "fin": "2026-12-05T12:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
    "groupe": "1499881",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7391095",
-   "slug": "epl-che-liv-2026-12-05-spread-home-3pt5",
-   "question": "Spread: Chelsea FC (-3.5)",
-   "cote": "Liverpool FC",
-   "idx": 1,
-   "prix": 0.9885,
-   "cat": "foot",
-   "fin": "2026-12-05T12:30:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1468129",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7394334",
-   "slug": "sea-mon-com-2026-12-05-spread-home-2pt5",
-   "question": "Spread: AC Monza (-2.5)",
-   "cote": "Como 1907",
-   "idx": 1,
-   "prix": 0.988,
-   "cat": "foot",
-   "fin": "2026-12-05T14:00:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1468459",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7394760",
-   "slug": "bun-b04-moe-2026-12-05-total-0pt5",
-   "question": "Bayer 04 Leverkusen vs. Borussia Mönchengladbach: O/U 0.5",
-   "cote": "Over",
-   "idx": 0,
-   "prix": 0.98,
-   "cat": "foot",
-   "fin": "2026-12-05T14:30:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1468529",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7394823",
-   "slug": "bun-lei-mai-2026-12-05-total-0pt5",
-   "question": "RB Leipzig vs. 1. FSV Mainz 05: O/U 0.5",
-   "cote": "Over",
-   "idx": 0,
-   "prix": 0.975,
-   "cat": "foot",
-   "fin": "2026-12-05T14:30:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1468536",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7395918",
-   "slug": "bun-uni-hsv-2026-12-05-exact-score-any-other",
-   "question": "Exact Score: Any Other Score?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9715,
-   "cat": "foot",
-   "fin": "2026-12-05T14:30:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1468668",
-   "dernier_essai": "2026-12-05T14:46+00:00"
-  },
-  {
-   "site": "polymarket",
-   "id": "7425143",
-   "slug": "bitcoin-above-50k-on-december-5-2026",
-   "question": "Will the price of Bitcoin be above $50,000 on December 5?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9735,
-   "cat": "crypto",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1473863"
-  },
-  {
-   "site": "polymarket",
-   "id": "7425147",
-   "slug": "bitcoin-above-54k-on-december-5-2026",
-   "question": "Will the price of Bitcoin be above $54,000 on December 5?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.996,
-   "cat": "crypto",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1473863"
-  },
-  {
-   "site": "polymarket",
-   "id": "7425145",
-   "slug": "bitcoin-above-52k-on-december-5-2026",
-   "question": "Will the price of Bitcoin be above $52,000 on December 5?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.99,
-   "cat": "crypto",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1473863"
-  },
-  {
-   "site": "polymarket",
-   "id": "7425149",
-   "slug": "bitcoin-above-56k-on-december-5-2026",
-   "question": "Will the price of Bitcoin be above $56,000 on December 5?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9975,
-   "cat": "crypto",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1473863"
-  },
-  {
-   "site": "polymarket",
-   "id": "7425128",
-   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-december-5-2026",
-   "question": "Will the price of Bitcoin be between $54,000 and $56,000 on December 5?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9945,
-   "cat": "crypto",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-05T05:47+00:00",
-   "groupe": "1473862"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -11769,18 +11160,6 @@
   },
   {
    "site": "limitless",
-   "id": "leones-vs-fuego-1796174100725",
-   "slug": "leones-vs-fuego-1796174100725",
-   "question": "Leones vs Fuego",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.9945,
-   "cat": "autre",
-   "fin": "2026-12-05T22:00:00+00:00",
-   "date": "2026-12-05T05:47+00:00"
-  },
-  {
-   "site": "limitless",
    "id": "spurs-vs-mavericks-1796265307852",
    "slug": "spurs-vs-mavericks-1796265307852",
    "question": "Spurs vs. Mavericks",
@@ -11853,7 +11232,7 @@
    "fin": "2026-12-05T08:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
    "groupe": "BTC|2026-12-05T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gate",
@@ -11867,7 +11246,7 @@
    "fin": "2026-12-05T08:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
    "groupe": "BTC|2026-12-05T08",
-   "dernier_essai": "2026-12-05T14:46+00:00"
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -11880,7 +11259,8 @@
    "cat": "crypto",
    "fin": "2026-12-05T21:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261205"
+   "groupe": "XBTCUSDT-ABOVE-20261205",
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "sxbet",
@@ -11893,7 +11273,8 @@
    "cat": "crypto",
    "fin": "2026-12-05T21:00:00+00:00",
    "date": "2026-12-05T05:47+00:00",
-   "groupe": "XBTCUSDT-ABOVE-20261205"
+   "groupe": "XBTCUSDT-ABOVE-20261205",
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "delta_monde",
@@ -11923,32 +11304,6 @@
   },
   {
    "site": "polymarket",
-   "id": "7396517",
-   "slug": "epl-ast-cry-2026-12-05-spread-away-2pt5",
-   "question": "Spread: Crystal Palace FC (-2.5)",
-   "cote": "Aston Villa FC",
-   "idx": 1,
-   "prix": 0.984,
-   "cat": "foot",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-12-05T14:46+00:00",
-   "groupe": "1468725"
-  },
-  {
-   "site": "polymarket",
-   "id": "7397349",
-   "slug": "epl-bou-hul-2026-12-05-exact-score-1-2",
-   "question": "Exact Score: AFC Bournemouth 1 - 2 Hull City AFC?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.972,
-   "cat": "foot",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-12-05T14:46+00:00",
-   "groupe": "1468863"
-  },
-  {
-   "site": "polymarket",
    "id": "7422188",
    "slug": "enl-kid-scu-2026-12-05-draw",
    "question": "Will Kidderminster Harriers FC vs. Scunthorpe United FC end in a draw?",
@@ -11958,33 +11313,8 @@
    "cat": "foot",
    "fin": "2026-12-05T15:00:00+00:00",
    "date": "2026-12-05T14:46+00:00",
-   "groupe": "1473424"
-  },
-  {
-   "site": "polymarket",
-   "id": "7397438",
-   "slug": "epl-mun-cov-2026-12-05-exact-score-0-4",
-   "question": "Exact Score: Manchester United FC 0 - 4 Coventry City FC?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.997,
-   "cat": "foot",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-12-05T14:46+00:00",
-   "groupe": "1468869"
-  },
-  {
-   "site": "polymarket",
-   "id": "7425127",
-   "slug": "ethereum-above-1500-on-december-5-2026",
-   "question": "Will the price of Ethereum be above $1,500 on December 5?",
-   "cote": "No",
-   "idx": 1,
-   "prix": 0.9952,
-   "cat": "crypto",
-   "fin": "2026-12-05T17:00:00+00:00",
-   "date": "2026-12-05T14:46+00:00",
-   "groupe": "1473861"
+   "groupe": "1473424",
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "polymarket",
@@ -12271,19 +11601,6 @@
   },
   {
    "site": "gemini",
-   "id": "GEMI-ETH2612051500-HI1280",
-   "slug": "ETH2612051500",
-   "question": "ETH price today at 10am EST — $1,280 or above",
-   "cote": "Oui",
-   "idx": 0,
-   "prix": 0.99,
-   "cat": "crypto",
-   "fin": "2026-12-05T15:00:00+00:00",
-   "date": "2026-12-05T14:46+00:00",
-   "groupe": "ETH2612051500"
-  },
-  {
-   "site": "gemini",
    "id": "GEMI-BTC2612052200-HI47500",
    "slug": "BTC2612052200",
    "question": "BTC price on December 5 — $47,500 or above",
@@ -12293,7 +11610,8 @@
    "cat": "crypto",
    "fin": "2026-12-05T22:00:00+00:00",
    "date": "2026-12-05T14:46+00:00",
-   "groupe": "BTC2612052200"
+   "groupe": "BTC2612052200",
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "gemini",
@@ -12306,7 +11624,8 @@
    "cat": "crypto",
    "fin": "2026-12-05T22:00:00+00:00",
    "date": "2026-12-05T14:46+00:00",
-   "groupe": "SOL2612052200"
+   "groupe": "SOL2612052200",
+   "dernier_essai": "2026-12-05T22:02+00:00"
   },
   {
    "site": "deribit",
@@ -12736,672 +12055,863 @@
    "fin": "2026-12-11T12:00:00+00:00",
    "date": "2026-12-05T14:46+00:00",
    "groupe": "BTC|2026-12-11T12"
-  }
- ],
- "obs_resolues": [
+  },
   {
-   "site": "cboe",
-   "id": "MSFT261012C00572500",
-   "slug": "MSFT|2026-10-12|572.5",
-   "question": "MSFT au-dessus de 572.5 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
+   "site": "polymarket",
+   "id": "7596118",
+   "slug": "will-bitcoin-dip-to-37k-on-december-5-2026",
+   "question": "Will Bitcoin dip to $37,000 on December 5?",
+   "cote": "No",
    "idx": 1,
-   "prix": 0.9882,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:16+00:00",
-   "groupe": "MSFT|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
+   "prix": 0.9825,
+   "cat": "crypto",
+   "fin": "2026-12-06T05:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1509646"
   },
   {
-   "site": "cboe",
-   "id": "MSFT261012C00575000",
-   "slug": "MSFT|2026-10-12|575",
-   "question": "MSFT au-dessus de 575 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
+   "site": "polymarket",
+   "id": "7596150",
+   "slug": "will-ethereum-dip-to-1100-on-december-5-2026",
+   "question": "Will Ethereum dip to $1,100 on December 5?",
+   "cote": "No",
    "idx": 1,
-   "prix": 0.9869,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:16+00:00",
-   "groupe": "MSFT|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
+   "prix": 0.9805,
+   "cat": "crypto",
+   "fin": "2026-12-06T05:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1509648"
   },
   {
-   "site": "cboe",
-   "id": "MSFT261012C00580000",
-   "slug": "MSFT|2026-10-12|580",
-   "question": "MSFT au-dessus de 580 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
+   "site": "polymarket",
+   "id": "7596080",
+   "slug": "will-bitcoin-reach-52k-on-december-5-2026",
+   "question": "Will Bitcoin reach $52,000 on December 5?",
+   "cote": "No",
    "idx": 1,
-   "prix": 0.9849,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:16+00:00",
-   "groupe": "MSFT|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00125000",
-   "slug": "NVDA|2026-10-12|125",
-   "question": "NVDA au-dessus de 125 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9878,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:16+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "AAPL261012C00345000",
-   "slug": "AAPL|2026-10-12|345",
-   "question": "AAPL au-dessus de 345 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
-   "idx": 1,
-   "prix": 0.9703,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:40+00:00",
-   "groupe": "AAPL|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00130000",
-   "slug": "NVDA|2026-10-12|130",
-   "question": "NVDA au-dessus de 130 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9878,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:40+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00135000",
-   "slug": "NVDA|2026-10-12|135",
-   "question": "NVDA au-dessus de 135 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9876,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:40+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00140000",
-   "slug": "NVDA|2026-10-12|140",
-   "question": "NVDA au-dessus de 140 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9872,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:40+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00145000",
-   "slug": "NVDA|2026-10-12|145",
-   "question": "NVDA au-dessus de 145 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9882,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:40+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00150000",
-   "slug": "NVDA|2026-10-12|150",
-   "question": "NVDA au-dessus de 150 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.988,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:59+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00155000",
-   "slug": "NVDA|2026-10-12|155",
-   "question": "NVDA au-dessus de 155 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9875,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:59+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00160000",
-   "slug": "NVDA|2026-10-12|160",
-   "question": "NVDA au-dessus de 160 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.987,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:59+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00165000",
-   "slug": "NVDA|2026-10-12|165",
-   "question": "NVDA au-dessus de 165 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9894,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:59+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00180000",
-   "slug": "NVDA|2026-10-12|180",
-   "question": "NVDA au-dessus de 180 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9705,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T06:59+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00195000",
-   "slug": "NVDA|2026-10-12|195",
-   "question": "NVDA au-dessus de 195 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9912,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:17+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00197500",
-   "slug": "NVDA|2026-10-12|197.5",
-   "question": "NVDA au-dessus de 197.5 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9803,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:17+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00200000",
-   "slug": "NVDA|2026-10-12|200",
-   "question": "NVDA au-dessus de 200 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9717,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:17+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00210000",
-   "slug": "NVDA|2026-10-12|210",
-   "question": "NVDA au-dessus de 210 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9748,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:17+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00220000",
-   "slug": "NVDA|2026-10-12|220",
-   "question": "NVDA au-dessus de 220 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9756,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:17+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "QQQ261012C00733000",
-   "slug": "QQQ|2026-10-12|733",
-   "question": "QQQ au-dessus de 733 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9702,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:32+00:00",
-   "groupe": "QQQ|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00237500",
-   "slug": "NVDA|2026-10-12|237.5",
-   "question": "NVDA au-dessus de 237.5 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
-   "idx": 1,
-   "prix": 0.9789,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:32+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00240000",
-   "slug": "NVDA|2026-10-12|240",
-   "question": "NVDA au-dessus de 240 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
-   "idx": 1,
-   "prix": 0.9916,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:32+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00242500",
-   "slug": "NVDA|2026-10-12|242.5",
-   "question": "NVDA au-dessus de 242.5 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
-   "idx": 1,
-   "prix": 0.9957,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:32+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00245000",
-   "slug": "NVDA|2026-10-12|245",
-   "question": "NVDA au-dessus de 245 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
-   "idx": 1,
-   "prix": 0.9964,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:32+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "NVDA261012C00247500",
-   "slug": "NVDA|2026-10-12|247.5",
-   "question": "NVDA au-dessus de 247.5 $ à la clôture du 12/10/2026 ?",
-   "cote": "En dessous",
-   "idx": 1,
-   "prix": 0.9989,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:54+00:00",
-   "groupe": "NVDA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00255000",
-   "slug": "TSLA|2026-10-12|255",
-   "question": "TSLA au-dessus de 255 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9753,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:54+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00260000",
-   "slug": "TSLA|2026-10-12|260",
-   "question": "TSLA au-dessus de 260 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.974,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:54+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00270000",
-   "slug": "TSLA|2026-10-12|270",
-   "question": "TSLA au-dessus de 270 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9734,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:54+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00275000",
-   "slug": "TSLA|2026-10-12|275",
-   "question": "TSLA au-dessus de 275 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.989,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T07:54+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00280000",
-   "slug": "TSLA|2026-10-12|280",
-   "question": "TSLA au-dessus de 280 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9721,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T08:10+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00305000",
-   "slug": "TSLA|2026-10-12|305",
-   "question": "TSLA au-dessus de 305 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9863,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T08:10+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00310000",
-   "slug": "TSLA|2026-10-12|310",
-   "question": "TSLA au-dessus de 310 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
-   "prix": 0.9879,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T08:10+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
-  },
-  {
-   "site": "cboe",
-   "id": "TSLA261012C00315000",
-   "slug": "TSLA|2026-10-12|315",
-   "question": "TSLA au-dessus de 315 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
-   "idx": 0,
    "prix": 0.994,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T08:10+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
+   "cat": "crypto",
+   "fin": "2026-12-06T05:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1509646"
   },
   {
-   "site": "cboe",
-   "id": "TSLA261012C00340000",
-   "slug": "TSLA|2026-10-12|340",
-   "question": "TSLA au-dessus de 340 $ à la clôture du 12/10/2026 ?",
-   "cote": "Au-dessus",
+   "site": "polymarket",
+   "id": "7596083",
+   "slug": "will-bitcoin-reach-51k-on-december-5-2026",
+   "question": "Will Bitcoin reach $51,000 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.992,
+   "cat": "crypto",
+   "fin": "2026-12-06T05:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1509646"
+  },
+  {
+   "site": "polymarket",
+   "id": "7596085",
+   "slug": "will-bitcoin-reach-50k-on-december-5-2026",
+   "question": "Will Bitcoin reach $50,000 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9905,
+   "cat": "crypto",
+   "fin": "2026-12-06T05:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1509646"
+  },
+  {
+   "site": "polymarket",
+   "id": "7531655",
+   "slug": "ere-her1-cam-2026-12-06-exact-score-4-0",
+   "question": "Exact Score: SC Heerenveen 4 - 0 SC Cambuur-Leeuwarden?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.98,
+   "cat": "foot",
+   "fin": "2026-12-06T11:15:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1495006"
+  },
+  {
+   "site": "polymarket",
+   "id": "7570803",
+   "slug": "highest-temperature-in-busan-on-december-6-2026-22c",
+   "question": "Will the highest temperature in Busan be 22°C on December 6?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9905,
+   "cat": "météo",
+   "fin": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1504533"
+  },
+  {
+   "site": "polymarket",
+   "id": "7491733",
+   "slug": "will-the-hunger-games-sunrise-on-the-reaping-3rd-weekend-box-office-be-between-25m-and-27pt5m",
+   "question": "Will \"The Hunger Games: Sunrise on the Reaping\" 3rd Weekend Box Office be between 25m and 27.5m?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.977,
+   "cat": "autre",
+   "fin": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1487210"
+  },
+  {
+   "site": "polymarket",
+   "id": "7423990",
+   "slug": "lal-bil-rea-2026-12-06-spread-home-2pt5",
+   "question": "Spread: Athletic Club (-2.5)",
+   "cote": "Real Madrid CF",
+   "idx": 1,
+   "prix": 0.9825,
+   "cat": "foot",
+   "fin": "2026-12-06T15:15:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1473725"
+  },
+  {
+   "site": "polymarket",
+   "id": "7402914",
+   "slug": "will-grand-theft-auto-vi-the-album-soundtrack-be-the-billboard-200-1-album-for-the-week-of-december-12",
+   "question": "Will \"Grand Theft Auto VI: The Album - Soundtrack\" be the Billboard 200 #1 album for the week of December 12?",
+   "cote": "Yes",
    "idx": 0,
-   "prix": 0.9766,
-   "cat": "bourse US",
-   "fin": "2026-10-12T20:00:00+00:00",
-   "date": "2026-10-10T08:10+00:00",
-   "groupe": "TSLA|2026-10-12",
-   "dernier_essai": "2026-10-13T11:23+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T14:38+00:00"
+   "prix": 0.972,
+   "cat": "autre",
+   "fin": "2026-12-08T23:59:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1470000"
+  },
+  {
+   "site": "polymarket",
+   "id": "4713379",
+   "slug": "will-the-bank-of-brazil-make-no-change-to-the-target-for-the-selic-rate-at-the-december-meeting-20260918",
+   "question": "Will the Bank of Brazil make no change to the target for the Selic rate at the December meeting?",
+   "cote": "Yes",
+   "idx": 0,
+   "prix": 0.9725,
+   "cat": "marchés",
+   "fin": "2026-12-09T11:59:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1045439"
+  },
+  {
+   "site": "polymarket",
+   "id": "7004029",
+   "slug": "will-annual-inflation-be-3pt3-or-less-in-november",
+   "question": "Will annual inflation be 3.3% or less in November?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9975,
+   "cat": "marchés",
+   "fin": "2026-12-10T13:30:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1376034"
+  },
+  {
+   "site": "polymarket",
+   "id": "7494411",
+   "slug": "elon-musk-of-tweets-december-4-december-11-2026-520-539",
+   "question": "Will Elon Musk post 520-539 tweets from December 4 to December 11, 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9955,
+   "cat": "tweets",
+   "fin": "2026-12-11T17:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1487974"
+  },
+  {
+   "site": "polymarket",
+   "id": "7494360",
+   "slug": "donald-trump-of-truth-social-posts-december-4-december-11-2026-20-39",
+   "question": "Will Donald Trump post 20-39 Truth Social posts from December 4 to December 11, 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9885,
+   "cat": "tweets",
+   "fin": "2026-12-11T17:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1487972"
+  },
+  {
+   "site": "polymarket",
+   "id": "7494391",
+   "slug": "elon-musk-of-tweets-december-4-december-11-2026-180-199",
+   "question": "Will Elon Musk post 180-199 tweets from December 4 to December 11, 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9955,
+   "cat": "tweets",
+   "fin": "2026-12-11T17:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1487974"
+  },
+  {
+   "site": "polymarket",
+   "id": "1283624",
+   "slug": "will-the-republican-party-win-the-la-05-house-seat",
+   "question": "Will the Republican Party win the LA-05 House seat?",
+   "cote": "Yes",
+   "idx": 0,
+   "prix": 0.9815,
+   "cat": "autre",
+   "fin": "2026-12-13T04:59:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "191483"
+  },
+  {
+   "site": "polymarket",
+   "id": "6685006",
+   "slug": "will-ninjas-in-pyjamas-win-the-pgl-major-singapore-2026-1793811600000",
+   "question": "Will Ninjas in Pyjamas Win the PGL Major Singapore 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9895,
+   "cat": "autre",
+   "fin": "2026-12-15T04:59:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "1314910"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXDPWORLDTOUR-NEGC26-PWAR",
+   "slug": "kxdpworldtour-negc26-pwar",
+   "question": "Nedbank Golf Challenge: Paul Waring wins — Paul Waring",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.9875,
+   "cat": "autre",
+   "fin": "2026-12-20T00:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "KXDPWORLDTOUR-NEGC26"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXDPWORLDTOUR-NEGC26-JLUI",
+   "slug": "kxdpworldtour-negc26-jlui",
+   "question": "Nedbank Golf Challenge: Joost Luiten wins — Joost Luiten",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.9815,
+   "cat": "autre",
+   "fin": "2026-12-20T00:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "KXDPWORLDTOUR-NEGC26"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXDPWORLDTOUR-NEGC26-JGUE",
+   "slug": "kxdpworldtour-negc26-jgue",
+   "question": "Nedbank Golf Challenge: Julien Guerrier wins — Julien Guerrier",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.9945,
+   "cat": "autre",
+   "fin": "2026-12-20T00:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "KXDPWORLDTOUR-NEGC26"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXDPWORLDTOUR-NEGC26-FLAC",
+   "slug": "kxdpworldtour-negc26-flac",
+   "question": "Nedbank Golf Challenge: Frederic LaCroix wins — Frederic LaCroix",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.982,
+   "cat": "autre",
+   "fin": "2026-12-20T00:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "KXDPWORLDTOUR-NEGC26"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXDPWORLDTOUR-NEGC26-EFER",
+   "slug": "kxdpworldtour-negc26-efer",
+   "question": "Nedbank Golf Challenge: Ewen Ferguson wins — Ewen Ferguson",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.9965,
+   "cat": "autre",
+   "fin": "2026-12-20T00:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "KXDPWORLDTOUR-NEGC26"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXBOXING-26DEC05VALLEGUADAR-GUADAR",
+   "slug": "kxboxing-26dec05valleguadar-guadar",
+   "question": "Ashley Roxana Felix Guadarrama wins — Ashley Roxana Felix Guadarrama",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.985,
+   "cat": "combat",
+   "fin": "2026-12-20T03:30:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "KXBOXING-26DEC05VALLEGUADAR"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXBOXING-26DEC05HERNANCRUZ-CRUZ",
+   "slug": "kxboxing-26dec05hernancruz-cruz",
+   "question": "Efrain Cruz wins — Efrain Cruz",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.985,
+   "cat": "combat",
+   "fin": "2026-12-20T03:30:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "KXBOXING-26DEC05HERNANCRUZ"
   },
   {
    "site": "limitless",
-   "id": "leyre-romero-gormaz-vs-alice-rame-1791794299720",
-   "slug": "leyre-romero-gormaz-vs-alice-rame-1791794299720",
-   "question": "Leyre Romero Gormaz vs Alice Rame",
+   "id": "mandatory-vs-cgn-esports-1796336100714",
+   "slug": "mandatory-vs-cgn-esports-1796336100714",
+   "question": "Mandatory vs CGN Esports",
    "cote": "Oui",
    "idx": 0,
    "prix": 0.9945,
    "cat": "autre",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-12T18:53+00:00",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "fin": "2026-12-06T16:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00"
   },
   {
-   "site": "smarkets",
-   "id": "170461494:470372608",
-   "slug": "170461494",
-   "question": "Peterborough United U21 vs Sheffield United U21 — Correct score : 0 - 0",
+   "site": "limitless",
+   "id": "parivision-vs-1win-1796425201730",
+   "slug": "parivision-vs-1win-1796425201730",
+   "question": "PARIVISION vs 1win",
    "cote": "Non",
    "idx": 1,
-   "prix": 0.9819,
-   "cat": "foot",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-13T07:19+00:00",
-   "groupe": "45374913",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "prix": 0.997,
+   "cat": "autre",
+   "fin": "2026-12-06T18:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00"
   },
   {
-   "site": "smarkets",
-   "id": "170461494:470372611",
-   "slug": "170461494",
-   "question": "Peterborough United U21 vs Sheffield United U21 — Correct score : 0 - 3",
-   "cote": "Non",
-   "idx": 1,
-   "prix": 0.9719,
-   "cat": "foot",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-13T07:19+00:00",
-   "groupe": "45374913",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "site": "limitless",
+   "id": "do-konca-vs-inner-circle-1796425201757",
+   "slug": "do-konca-vs-inner-circle-1796425201757",
+   "question": "DO KONCA vs Inner Circle",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.997,
+   "cat": "autre",
+   "fin": "2026-12-06T18:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00"
   },
   {
-   "site": "smarkets",
-   "id": "170461494:470372620",
-   "slug": "170461494",
-   "question": "Peterborough United U21 vs Sheffield United U21 — Correct score : 3 - 0",
+   "site": "limitless",
+   "id": "yellow-submarine-vs-cyberhero-1796425201770",
+   "slug": "yellow-submarine-vs-cyberhero-1796425201770",
+   "question": "Yellow Submarine vs CyberHero",
    "cote": "Non",
    "idx": 1,
-   "prix": 0.9748,
-   "cat": "foot",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-13T07:49+00:00",
-   "groupe": "45374913",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "prix": 0.997,
+   "cat": "autre",
+   "fin": "2026-12-06T18:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00"
   },
   {
-   "site": "smarkets",
-   "id": "170461494:470372626",
-   "slug": "170461494",
-   "question": "Peterborough United U21 vs Sheffield United U21 — Correct score : Any other draw",
+   "site": "gemini",
+   "id": "GEMI-GOLF-HER-WIN-20261206-BRENNAN",
+   "slug": "GOLF-HER-WIN-20261206",
+   "question": "Hero World Challenge Winner — Michael Brennan",
    "cote": "Non",
    "idx": 1,
-   "prix": 0.9919,
-   "cat": "foot",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-13T07:49+00:00",
-   "groupe": "45374913",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "prix": 0.99,
+   "cat": "autre",
+   "fin": "2026-12-07T04:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "GOLF-HER-WIN-20261206"
   },
   {
-   "site": "smarkets",
-   "id": "170461503:470372667",
-   "slug": "170461503",
-   "question": "Peterborough United U21 vs Sheffield United U21 — Winner and both teams to score : Draw / No",
+   "site": "gemini",
+   "id": "GEMI-GOLF-HER-WIN-20261206-MATSUYAMA",
+   "slug": "GOLF-HER-WIN-20261206",
+   "question": "Hero World Challenge Winner — Hideki Matsuyama",
    "cote": "Non",
    "idx": 1,
-   "prix": 0.9819,
-   "cat": "foot",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-13T09:47+00:00",
-   "groupe": "45374913",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "prix": 0.99,
+   "cat": "autre",
+   "fin": "2026-12-07T04:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "GOLF-HER-WIN-20261206"
   },
   {
-   "site": "smarkets",
-   "id": "170461519:470372721",
-   "slug": "170461519",
-   "question": "Peterborough United U21 vs Sheffield United U21 — Winner and over/under 1.5 : Draw / under 1.5 goals",
+   "site": "gemini",
+   "id": "GEMI-GOLF-HER-T5-20261206-GOTTERUP",
+   "slug": "GOLF-HER-T5-20261206",
+   "question": "Hero World Challenge Top 5 Finish — Chris Gotterup",
    "cote": "Non",
    "idx": 1,
-   "prix": 0.9819,
-   "cat": "foot",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-13T09:47+00:00",
-   "groupe": "45374913",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "prix": 0.99,
+   "cat": "autre",
+   "fin": "2026-12-07T04:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "GOLF-HER-T5-20261206"
   },
   {
-   "site": "smarkets",
-   "id": "170461639:470373010",
-   "slug": "170461639",
-   "question": "Galatasaray SK U19 vs FC Barcelona U19 — Correct score : 1 - 0",
+   "site": "gemini",
+   "id": "GEMI-NHL-2612052030-WSH-CGY-M-WSH",
+   "slug": "NHL-2612052030-WSH-CGY-M",
+   "question": "Washington vs Calgary",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.98,
+   "cat": "sport US",
+   "fin": "2026-12-07T08:30:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "NHL-2612052030-WSH-CGY-M"
+  },
+  {
+   "site": "gemini",
+   "id": "GEMI-NCAAM-2612052000-TARL-PITT-M-PITT",
+   "slug": "NCAAM-2612052000-TARL-PITT-M",
+   "question": "Tarleton State vs Pittsburgh",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.98,
+   "cat": "sport US",
+   "fin": "2026-12-07T20:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "NCAAM-2612052000-TARL-PITT-M"
+  },
+  {
+   "site": "gemini",
+   "id": "GEMI-NCAAM-2612052000-TARL-PITT-M-TARL",
+   "slug": "NCAAM-2612052000-TARL-PITT-M",
+   "question": "Tarleton State vs Pittsburgh",
    "cote": "Non",
    "idx": 1,
-   "prix": 0.9892,
-   "cat": "foot",
-   "fin": "2026-10-13T15:00:00+00:00",
-   "date": "2026-10-13T10:06+00:00",
-   "groupe": "45374914",
-   "gagne": 1,
-   "resolu_le": "2026-10-13T15:05+00:00"
+   "prix": 0.98,
+   "cat": "sport US",
+   "fin": "2026-12-07T20:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "NCAAM-2612052000-TARL-PITT-M"
   },
+  {
+   "site": "deribit",
+   "id": "BTC-6DEC26-48000-C",
+   "slug": "BTC|2026-12-06|48000",
+   "question": "BTC au-dessus de 48 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9731,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "deribit",
+   "id": "BTC-6DEC26-49500-C",
+   "slug": "BTC|2026-12-06|49500",
+   "question": "BTC au-dessus de 49 500 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9838,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "deribit",
+   "id": "BTC-6DEC26-50000-C",
+   "slug": "BTC|2026-12-06|50000",
+   "question": "BTC au-dessus de 50 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9856,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "deribit",
+   "id": "BTC-6DEC26-49000-C",
+   "slug": "BTC|2026-12-06|49000",
+   "question": "BTC au-dessus de 49 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9807,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "deribit",
+   "id": "BTC-6DEC26-48500-C",
+   "slug": "BTC|2026-12-06|48500",
+   "question": "BTC au-dessus de 48 500 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9769,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "okx",
+   "id": "BTC-USD_UM-261206-50500-C",
+   "slug": "BTC|2026-12-06|50500",
+   "question": "BTC au-dessus de 50 500 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9787,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "okx",
+   "id": "BTC-USD_UM-261206-57000-C",
+   "slug": "BTC|2026-12-06|57000",
+   "question": "BTC au-dessus de 57 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9983,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "okx",
+   "id": "BTC-USD_UM-261206-53000-C",
+   "slug": "BTC|2026-12-06|53000",
+   "question": "BTC au-dessus de 53 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9918,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "okx",
+   "id": "BTC-USD_UM-261206-58000-C",
+   "slug": "BTC|2026-12-06|58000",
+   "question": "BTC au-dessus de 58 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9989,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "okx",
+   "id": "BTC-USD_UM-261206-52000-C",
+   "slug": "BTC|2026-12-06|52000",
+   "question": "BTC au-dessus de 52 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9879,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "delta_inde",
+   "id": "C-BTC-56800-061226",
+   "slug": "BTC|2026-12-06|56800",
+   "question": "BTC au-dessus de 56 800 $ le 06/12/2026 à 12 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9957,
+   "cat": "crypto",
+   "fin": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T12"
+  },
+  {
+   "site": "delta_inde",
+   "id": "C-BTC-56400-061226",
+   "slug": "BTC|2026-12-06|56400",
+   "question": "BTC au-dessus de 56 400 $ le 06/12/2026 à 12 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9955,
+   "cat": "crypto",
+   "fin": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T12"
+  },
+  {
+   "site": "delta_inde",
+   "id": "C-BTC-56000-061226",
+   "slug": "BTC|2026-12-06|56000",
+   "question": "BTC au-dessus de 56 000 $ le 06/12/2026 à 12 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9953,
+   "cat": "crypto",
+   "fin": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T12"
+  },
+  {
+   "site": "delta_inde",
+   "id": "C-BTC-55600-061226",
+   "slug": "BTC|2026-12-06|55600",
+   "question": "BTC au-dessus de 55 600 $ le 06/12/2026 à 12 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9952,
+   "cat": "crypto",
+   "fin": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T12"
+  },
+  {
+   "site": "delta_inde",
+   "id": "C-BTC-55400-061226",
+   "slug": "BTC|2026-12-06|55400",
+   "question": "BTC au-dessus de 55 400 $ le 06/12/2026 à 12 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9952,
+   "cat": "crypto",
+   "fin": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T12"
+  },
+  {
+   "site": "gate",
+   "id": "BTC_USDT-20261206-37000-C",
+   "slug": "BTC|2026-12-06|37000",
+   "question": "BTC au-dessus de 37 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.9787,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "gate",
+   "id": "BTC_USDT-20261206-38000-C",
+   "slug": "BTC|2026-12-06|38000",
+   "question": "BTC au-dessus de 38 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.9706,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "gate",
+   "id": "BTC_USDT-20261206-48500-C",
+   "slug": "BTC|2026-12-06|48500",
+   "question": "BTC au-dessus de 48 500 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9777,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "gate",
+   "id": "BTC_USDT-20261206-50000-C",
+   "slug": "BTC|2026-12-06|50000",
+   "question": "BTC au-dessus de 50 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9861,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "gate",
+   "id": "BTC_USDT-20261206-49000-C",
+   "slug": "BTC|2026-12-06|49000",
+   "question": "BTC au-dessus de 49 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9808,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "aevo",
+   "id": "BTC-06DEC26-34000-C",
+   "slug": "BTC|2026-12-06|34000",
+   "question": "BTC au-dessus de 34 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.9954,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "aevo",
+   "id": "BTC-06DEC26-35000-C",
+   "slug": "BTC|2026-12-06|35000",
+   "question": "BTC au-dessus de 35 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.9921,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "aevo",
+   "id": "BTC-06DEC26-36000-C",
+   "slug": "BTC|2026-12-06|36000",
+   "question": "BTC au-dessus de 36 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.9859,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "aevo",
+   "id": "BTC-06DEC26-38000-C",
+   "slug": "BTC|2026-12-06|38000",
+   "question": "BTC au-dessus de 38 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.972,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "aevo",
+   "id": "BTC-06DEC26-48000-C",
+   "slug": "BTC|2026-12-06|48000",
+   "question": "BTC au-dessus de 48 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9715,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "thalex",
+   "id": "BTC-06DEC26-38000-C",
+   "slug": "BTC|2026-12-06|38000",
+   "question": "BTC au-dessus de 38 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.9718,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "thalex",
+   "id": "ETH-06DEC26-1570-C",
+   "slug": "ETH|2026-12-06|1570",
+   "question": "ETH au-dessus de 1 570 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.987,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "ETH|2026-12-06T08"
+  },
+  {
+   "site": "thalex",
+   "id": "BTC-06DEC26-37000-C",
+   "slug": "BTC|2026-12-06|37000",
+   "question": "BTC au-dessus de 37 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "Au-dessus",
+   "idx": 0,
+   "prix": 0.9803,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "thalex",
+   "id": "ETH-06DEC26-1530-C",
+   "slug": "ETH|2026-12-06|1530",
+   "question": "ETH au-dessus de 1 530 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9752,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "ETH|2026-12-06T08"
+  },
+  {
+   "site": "thalex",
+   "id": "BTC-06DEC26-51000-C",
+   "slug": "BTC|2026-12-06|51000",
+   "question": "BTC au-dessus de 51 000 $ le 06/12/2026 à 8 h UTC ?",
+   "cote": "En dessous",
+   "idx": 1,
+   "prix": 0.9902,
+   "cat": "crypto",
+   "fin": "2026-12-06T08:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "BTC|2026-12-06T08"
+  },
+  {
+   "site": "sxbet",
+   "id": "0xda2c2cc25fe9a8e67c2cff9dea4a2508e103ce03f6d6bba0fcb613fb61429ae8",
+   "slug": "XBTCUSDT-ABOVE-20261206",
+   "question": "Bitcoin (BTC) above on December 6 vs  — BTC above $50,000 / BTC at or below $50,000 (Bitcoin)",
+   "cote": "BTC at or below $50,000",
+   "idx": 1,
+   "prix": 0.9757,
+   "cat": "crypto",
+   "fin": "2026-12-06T21:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "XBTCUSDT-ABOVE-20261206"
+  },
+  {
+   "site": "sxbet",
+   "id": "0x6469309f28cc432f87c472d11e0cc809b57c232d4383e37336b849e708526e88",
+   "slug": "XBTCUSDT-ABOVE-20261206",
+   "question": "Bitcoin (BTC) above on December 6 vs  — BTC above $52,000 / BTC at or below $52,000 (Bitcoin)",
+   "cote": "BTC at or below $52,000",
+   "idx": 1,
+   "prix": 0.9869,
+   "cat": "crypto",
+   "fin": "2026-12-06T21:00:00+00:00",
+   "date": "2026-12-05T22:02+00:00",
+   "groupe": "XBTCUSDT-ABOVE-20261206"
+  }
+ ],
+ "obs_resolues": [
   {
    "site": "smarkets",
    "id": "170461639:470373015",
@@ -316117,62 +315627,678 @@
    "groupe": "BTC|2026-12-05T12",
    "gagne": 1,
    "resolu_le": "2026-12-05T14:46+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7478077",
+   "slug": "elon-musk-of-tweets-december-3-december-5-2026-190-214",
+   "question": "Will Elon Musk post 190-214 tweets from December 3 to December 5, 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9985,
+   "cat": "tweets",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-04T08:17+00:00",
+   "groupe": "1484805",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7478076",
+   "slug": "elon-musk-of-tweets-december-3-december-5-2026-165-189",
+   "question": "Will Elon Musk post 165-189 tweets from December 3 to December 5, 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9925,
+   "cat": "tweets",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-04T08:17+00:00",
+   "groupe": "1484805",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7478075",
+   "slug": "elon-musk-of-tweets-december-3-december-5-2026-140-164",
+   "question": "Will Elon Musk post 140-164 tweets from December 3 to December 5, 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.986,
+   "cat": "tweets",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-04T17:03+00:00",
+   "groupe": "1484805",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7478071",
+   "slug": "elon-musk-of-tweets-december-3-december-5-2026-40-64",
+   "question": "Will Elon Musk post 40-64 tweets from December 3 to December 5, 2026?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9985,
+   "cat": "tweets",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-04T23:58+00:00",
+   "groupe": "1484805",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7425143",
+   "slug": "bitcoin-above-50k-on-december-5-2026",
+   "question": "Will the price of Bitcoin be above $50,000 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9735,
+   "cat": "crypto",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1473863",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7425147",
+   "slug": "bitcoin-above-54k-on-december-5-2026",
+   "question": "Will the price of Bitcoin be above $54,000 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.996,
+   "cat": "crypto",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1473863",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7425145",
+   "slug": "bitcoin-above-52k-on-december-5-2026",
+   "question": "Will the price of Bitcoin be above $52,000 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.99,
+   "cat": "crypto",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1473863",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7425149",
+   "slug": "bitcoin-above-56k-on-december-5-2026",
+   "question": "Will the price of Bitcoin be above $56,000 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9975,
+   "cat": "crypto",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1473863",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7425128",
+   "slug": "will-the-price-of-bitcoin-be-between-54000-56000-on-december-5-2026",
+   "question": "Will the price of Bitcoin be between $54,000 and $56,000 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9945,
+   "cat": "crypto",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1473862",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7396517",
+   "slug": "epl-ast-cry-2026-12-05-spread-away-2pt5",
+   "question": "Spread: Crystal Palace FC (-2.5)",
+   "cote": "Aston Villa FC",
+   "idx": 1,
+   "prix": 0.984,
+   "cat": "foot",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-12-05T14:46+00:00",
+   "groupe": "1468725",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7397349",
+   "slug": "epl-bou-hul-2026-12-05-exact-score-1-2",
+   "question": "Exact Score: AFC Bournemouth 1 - 2 Hull City AFC?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.972,
+   "cat": "foot",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-12-05T14:46+00:00",
+   "groupe": "1468863",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7397438",
+   "slug": "epl-mun-cov-2026-12-05-exact-score-0-4",
+   "question": "Exact Score: Manchester United FC 0 - 4 Coventry City FC?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.997,
+   "cat": "foot",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-12-05T14:46+00:00",
+   "groupe": "1468869",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7425127",
+   "slug": "ethereum-above-1500-on-december-5-2026",
+   "question": "Will the price of Ethereum be above $1,500 on December 5?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9952,
+   "cat": "crypto",
+   "fin": "2026-12-05T17:00:00+00:00",
+   "date": "2026-12-05T14:46+00:00",
+   "groupe": "1473861",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7391095",
+   "slug": "epl-che-liv-2026-12-05-spread-home-3pt5",
+   "question": "Spread: Chelsea FC (-3.5)",
+   "cote": "Liverpool FC",
+   "idx": 1,
+   "prix": 0.9885,
+   "cat": "foot",
+   "fin": "2026-12-05T12:30:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1468129",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7394334",
+   "slug": "sea-mon-com-2026-12-05-spread-home-2pt5",
+   "question": "Spread: AC Monza (-2.5)",
+   "cote": "Como 1907",
+   "idx": 1,
+   "prix": 0.988,
+   "cat": "foot",
+   "fin": "2026-12-05T14:00:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1468459",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7394760",
+   "slug": "bun-b04-moe-2026-12-05-total-0pt5",
+   "question": "Bayer 04 Leverkusen vs. Borussia Mönchengladbach: O/U 0.5",
+   "cote": "Over",
+   "idx": 0,
+   "prix": 0.98,
+   "cat": "foot",
+   "fin": "2026-12-05T14:30:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1468529",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7394823",
+   "slug": "bun-lei-mai-2026-12-05-total-0pt5",
+   "question": "RB Leipzig vs. 1. FSV Mainz 05: O/U 0.5",
+   "cote": "Over",
+   "idx": 0,
+   "prix": 0.975,
+   "cat": "foot",
+   "fin": "2026-12-05T14:30:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1468536",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "polymarket",
+   "id": "7395918",
+   "slug": "bun-uni-hsv-2026-12-05-exact-score-any-other",
+   "question": "Exact Score: Any Other Score?",
+   "cote": "No",
+   "idx": 1,
+   "prix": 0.9715,
+   "cat": "foot",
+   "fin": "2026-12-05T14:30:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "groupe": "1468668",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXEOWEEK-26NOV21-3",
+   "slug": "kxeoweek-26nov21-3",
+   "question": "Will the President sign more than 3 Executive Orders between Nov 15, 2026 and Nov 21, 2026? — Above 3",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.975,
+   "cat": "politique",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-11-16T08:17+00:00",
+   "groupe": "KXEOWEEK-26NOV21",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXEOWEEK-26NOV21-4",
+   "slug": "kxeoweek-26nov21-4",
+   "question": "Will the President sign more than 4 Executive Orders between Nov 15, 2026 and Nov 21, 2026? — Above 4",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.975,
+   "cat": "politique",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-11-16T18:41+00:00",
+   "groupe": "KXEOWEEK-26NOV21",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXBIGSKYOPEN-27-29NOV26",
+   "slug": "kxbigskyopen-27-29nov26",
+   "question": "Will Big Sky open before Nov 29, 2026? — Before Nov 29, 2026",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.975,
+   "cat": "autre",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-11-18T01:48+00:00",
+   "groupe": "KXBIGSKYOPEN-27",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXASPENMTNOPEN-27-29NOV26",
+   "slug": "kxaspenmtnopen-27-29nov26",
+   "question": "Will Aspen Mountain open before Nov 29, 2026? — Before Nov 29, 2026",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-11-18T01:48+00:00",
+   "groupe": "KXASPENMTNOPEN-27",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXUFCMOV-26NOV21CANALI-DRAW",
+   "slug": "kxufcmov-26nov21canali-draw",
+   "question": "Fight ends in a draw/no contest? — Draw/No Contest",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.98,
+   "cat": "combat",
+   "fin": "2026-12-05T18:00:00+00:00",
+   "date": "2026-11-19T07:47+00:00",
+   "groupe": "KXUFCMOV-26NOV21CANALI",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXSTEAMBOATOPEN-27-29NOV26",
+   "slug": "kxsteamboatopen-27-29nov26",
+   "question": "Will Steamboat open before Nov 29, 2026? — Before Nov 29, 2026",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-11-19T16:53+00:00",
+   "groupe": "KXSTEAMBOATOPEN-27",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXSNOWBIRDOPEN-27-29NOV26",
+   "slug": "kxsnowbirdopen-27-29nov26",
+   "question": "Will Snowbird open before Nov 29, 2026? — Before Nov 29, 2026",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.985,
+   "cat": "météo",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-11-19T16:53+00:00",
+   "groupe": "KXSNOWBIRDOPEN-27",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXUFCMOV-26NOV21GAZTEI-TEISUB",
+   "slug": "kxufcmov-26nov21gaztei-teisub",
+   "question": "Tallison Teixeira wins by Submission? — Tallison Teixeira by Submission",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.98,
+   "cat": "combat",
+   "fin": "2026-12-05T16:30:00+00:00",
+   "date": "2026-11-19T16:53+00:00",
+   "groupe": "KXUFCMOV-26NOV21GAZTEI",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXUFCMOV-26NOV21STEVAL-VALSUB",
+   "slug": "kxufcmov-26nov21steval-valsub",
+   "question": "Kevin Vallejos wins by Submission? — Kevin Vallejos by Submission",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.975,
+   "cat": "combat",
+   "fin": "2026-12-05T19:30:00+00:00",
+   "date": "2026-11-20T12:55+00:00",
+   "groupe": "KXUFCMOV-26NOV21STEVAL",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXUFCMOV-26NOV21PROSTI-STISUB",
+   "slug": "kxufcmov-26nov21prosti-stisub",
+   "question": "Navajo Stirling wins by Submission? — Navajo Stirling by Submission",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.975,
+   "cat": "combat",
+   "fin": "2026-12-05T20:00:00+00:00",
+   "date": "2026-11-20T12:55+00:00",
+   "groupe": "KXUFCMOV-26NOV21PROSTI",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXWMTCC-26DEC05-T121.5",
+   "slug": "kxwmtcc-26dec05-t121.5",
+   "question": "Will Walmart Credit Card Spend for November 2026 be above 121.5 ? — Above 121.5",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.98,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-17T19:27+00:00",
+   "groupe": "KXWMTCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXUALCC-26DEC05-T92",
+   "slug": "kxualcc-26dec05-t92",
+   "question": "Will United Airlines Credit Card Spend for November 2026 be above 92 ? — Above 92",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.98,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-17T19:27+00:00",
+   "groupe": "KXUALCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXSHELCC-26DEC05-T81.5",
+   "slug": "kxshelcc-26dec05-t81.5",
+   "question": "Will Shell Credit Card Spend for November 2026 be above 81.5 ? — Above 81.5",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.98,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-17T19:27+00:00",
+   "groupe": "KXSHELCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXDLTRCC-26DEC05-T108.5",
+   "slug": "kxdltrcc-26dec05-t108.5",
+   "question": "Will Dollar Tree Credit Card Spend for November 2026 be above 108.5? — Above 108.5",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-18T01:48+00:00",
+   "groupe": "KXDLTRCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXASOCC-26DEC05-T75",
+   "slug": "kxasocc-26dec05-t75",
+   "question": "Will Academy Sports + Outdoors Credit Card Spend for November 2026 be above 75? — Above 75",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-18T01:48+00:00",
+   "groupe": "KXASOCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXLUVCC-26DEC05-T92",
+   "slug": "kxluvcc-26dec05-t92",
+   "question": "Will Southwest Airlines Credit Card Spend for November 2026 be above 92 ? — Above 92",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-18T18:11+00:00",
+   "groupe": "KXLUVCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXCBRLCC-26DEC05-T108.5",
+   "slug": "kxcbrlcc-26dec05-t108.5",
+   "question": "Will Cracker Barrel Credit Card Spend for November 2026 be above 108.5? — Above 108.5",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.98,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-18T18:11+00:00",
+   "groupe": "KXCBRLCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXWMTCC-26DEC05-T126",
+   "slug": "kxwmtcc-26dec05-t126",
+   "question": "Will Walmart Credit Card Spend for November 2026 be above 126 ? — Above 126",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-19T07:47+00:00",
+   "groupe": "KXWMTCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXULTACC-26DEC05-T103.5",
+   "slug": "kxultacc-26dec05-t103.5",
+   "question": "Will Ulta Credit Card Spend for November 2026 be above 103.5 ? — Above 103.5",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.975,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-19T07:47+00:00",
+   "groupe": "KXULTACC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXSHELCC-26DEC05-T123.5",
+   "slug": "kxshelcc-26dec05-t123.5",
+   "question": "Will Shell Credit Card Spend for November 2026 be above 123.5 ? — Above 123.5",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-19T07:47+00:00",
+   "groupe": "KXSHELCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXSHELCC-26DEC05-T121.5",
+   "slug": "kxshelcc-26dec05-t121.5",
+   "question": "Will Shell Credit Card Spend for November 2026 be above 121.5 ? — Above 121.5",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.985,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-19T07:47+00:00",
+   "groupe": "KXSHELCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "kalshi",
+   "id": "KXSHELCC-26DEC05-T119",
+   "slug": "kxshelcc-26dec05-t119",
+   "question": "Will Shell Credit Card Spend for November 2026 be above 119 ? — Above 119",
+   "cote": "Non",
+   "idx": 1,
+   "prix": 0.975,
+   "cat": "autre",
+   "fin": "2026-12-05T04:59:00+00:00",
+   "date": "2026-11-19T07:47+00:00",
+   "groupe": "KXSHELCC-26DEC05",
+   "dernier_essai": "2026-12-05T14:46+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "limitless",
+   "id": "leones-vs-fuego-1796174100725",
+   "slug": "leones-vs-fuego-1796174100725",
+   "question": "Leones vs Fuego",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.9945,
+   "cat": "autre",
+   "fin": "2026-12-05T22:00:00+00:00",
+   "date": "2026-12-05T05:47+00:00",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
+  },
+  {
+   "site": "gemini",
+   "id": "GEMI-ETH2612051500-HI1280",
+   "slug": "ETH2612051500",
+   "question": "ETH price today at 10am EST — $1,280 or above",
+   "cote": "Oui",
+   "idx": 0,
+   "prix": 0.99,
+   "cat": "crypto",
+   "fin": "2026-12-05T15:00:00+00:00",
+   "date": "2026-12-05T14:46+00:00",
+   "groupe": "ETH2612051500",
+   "gagne": 1,
+   "resolu_le": "2026-12-05T22:02+00:00"
   }
  ],
  "apprentissage": {
-  "cboe|cat:bourse US": {
-   "n": 61,
-   "gagnes": 60,
-   "prix_moy": 0.98797,
-   "taux_reel": 0.98361
-  },
-  "cboe|tranche:>=0.985": {
-   "n": 6,
-   "gagnes": 6,
-   "prix_moy": 0.98752,
-   "taux_reel": 1.0
-  },
-  "cboe|tranche:>=0.97": {
-   "n": 14,
-   "gagnes": 14,
-   "prix_moy": 0.97069,
-   "taux_reel": 1.0
-  },
-  "cboe|tranche:>=0.975": {
-   "n": 4,
-   "gagnes": 4,
-   "prix_moy": 0.9765,
-   "taux_reel": 1.0
-  },
-  "limitless|cat:autre": {
-   "n": 299,
-   "gagnes": 299,
-   "prix_moy": 0.9918,
-   "taux_reel": 1.0
-  },
-  "limitless|tranche:>=0.99": {
-   "n": 277,
-   "gagnes": 277,
-   "prix_moy": 0.99392,
-   "taux_reel": 1.0
-  },
   "smarkets|cat:foot": {
    "n": 171,
    "gagnes": 168,
-   "prix_moy": 0.98056,
+   "prix_moy": 0.98043,
    "taux_reel": 0.98246
   },
-  "smarkets|tranche:>=0.98": {
-   "n": 139,
-   "gagnes": 136,
-   "prix_moy": 0.98251,
-   "taux_reel": 0.97842
+  "smarkets|tranche:>=0.975": {
+   "n": 93,
+   "gagnes": 91,
+   "prix_moy": 0.97811,
+   "taux_reel": 0.97849
   },
-  "smarkets|tranche:>=0.985": {
-   "n": 115,
-   "gagnes": 110,
-   "prix_moy": 0.98741,
-   "taux_reel": 0.95652
+  "smarkets|tranche:>=0.97": {
+   "n": 82,
+   "gagnes": 79,
+   "prix_moy": 0.97225,
+   "taux_reel": 0.96341
+  },
+  "cboe|cat:bourse US": {
+   "n": 56,
+   "gagnes": 55,
+   "prix_moy": 0.98883,
+   "taux_reel": 0.98214
   },
   "cboe|tranche:>=0.995": {
    "n": 29,
@@ -316187,16 +316313,16 @@
    "taux_reel": 0.99003
   },
   "polymarket|tranche:>=0.995": {
-   "n": 525,
-   "gagnes": 524,
+   "n": 528,
+   "gagnes": 527,
    "prix_moy": 0.99703,
-   "taux_reel": 0.9981
+   "taux_reel": 0.99811
   },
   "polymarket|tranche:>=0.975": {
-   "n": 343,
-   "gagnes": 337,
-   "prix_moy": 0.9772,
-   "taux_reel": 0.98251
+   "n": 344,
+   "gagnes": 338,
+   "prix_moy": 0.97719,
+   "taux_reel": 0.98256
   },
   "smarkets|cat:tennis": {
    "n": 9,
@@ -316211,34 +316337,34 @@
    "taux_reel": 0.97222
   },
   "polymarket|cat:tweets": {
-   "n": 89,
-   "gagnes": 87,
-   "prix_moy": 0.98648,
-   "taux_reel": 0.97753
+   "n": 90,
+   "gagnes": 88,
+   "prix_moy": 0.98662,
+   "taux_reel": 0.97778
   },
   "polymarket|tranche:>=0.98": {
-   "n": 297,
-   "gagnes": 292,
-   "prix_moy": 0.98231,
-   "taux_reel": 0.98316
+   "n": 299,
+   "gagnes": 294,
+   "prix_moy": 0.9823,
+   "taux_reel": 0.98328
   },
   "polymarket|cat:crypto": {
-   "n": 334,
-   "gagnes": 329,
-   "prix_moy": 0.98933,
-   "taux_reel": 0.98503
+   "n": 337,
+   "gagnes": 332,
+   "prix_moy": 0.98931,
+   "taux_reel": 0.98516
   },
   "polymarket|tranche:>=0.985": {
-   "n": 306,
-   "gagnes": 304,
+   "n": 308,
+   "gagnes": 306,
    "prix_moy": 0.98732,
-   "taux_reel": 0.99346
+   "taux_reel": 0.99351
   },
   "polymarket|tranche:>=0.97": {
-   "n": 313,
-   "gagnes": 304,
+   "n": 316,
+   "gagnes": 307,
    "prix_moy": 0.9721,
-   "taux_reel": 0.97125
+   "taux_reel": 0.97152
   },
   "polymarket|cat:autre": {
    "n": 809,
@@ -316258,6 +316384,12 @@
    "prix_moy": 0.97739,
    "taux_reel": 1.0
   },
+  "limitless|tranche:>=0.99": {
+   "n": 277,
+   "gagnes": 277,
+   "prix_moy": 0.99392,
+   "taux_reel": 1.0
+  },
   "limitless|tranche:>=0.97": {
    "n": 17,
    "gagnes": 17,
@@ -316265,34 +316397,34 @@
    "taux_reel": 1.0
   },
   "gemini|cat:crypto": {
-   "n": 342,
-   "gagnes": 246,
-   "prix_moy": 0.98567,
-   "taux_reel": 0.7193
+   "n": 343,
+   "gagnes": 247,
+   "prix_moy": 0.98569,
+   "taux_reel": 0.72012
   },
   "gemini|tranche:>=0.99": {
-   "n": 406,
-   "gagnes": 253,
+   "n": 407,
+   "gagnes": 254,
    "prix_moy": 0.99,
-   "taux_reel": 0.62315
-  },
-  "smarkets|tranche:>=0.97": {
-   "n": 81,
-   "gagnes": 78,
-   "prix_moy": 0.97227,
-   "taux_reel": 0.96296
+   "taux_reel": 0.62408
   },
   "polymarket|tranche:>=0.99": {
-   "n": 385,
-   "gagnes": 382,
+   "n": 386,
+   "gagnes": 383,
    "prix_moy": 0.99262,
-   "taux_reel": 0.99221
+   "taux_reel": 0.99223
   },
   "limitless|tranche:>=0.985": {
    "n": 57,
    "gagnes": 57,
    "prix_moy": 0.98806,
    "taux_reel": 1.0
+  },
+  "smarkets|tranche:>=0.985": {
+   "n": 114,
+   "gagnes": 109,
+   "prix_moy": 0.9874,
+   "taux_reel": 0.95614
   },
   "limitless|tranche:>=0.98": {
    "n": 65,
@@ -316312,17 +316444,23 @@
    "prix_moy": 0.98246,
    "taux_reel": 0.97576
   },
-  "polymarket|cat:foot": {
-   "n": 226,
-   "gagnes": 225,
-   "prix_moy": 0.98128,
-   "taux_reel": 0.99558
-  },
-  "smarkets|tranche:>=0.975": {
-   "n": 92,
-   "gagnes": 90,
-   "prix_moy": 0.9781,
+  "smarkets|tranche:>=0.98": {
+   "n": 138,
+   "gagnes": 135,
+   "prix_moy": 0.98252,
    "taux_reel": 0.97826
+  },
+  "polymarket|cat:foot": {
+   "n": 234,
+   "gagnes": 233,
+   "prix_moy": 0.98131,
+   "taux_reel": 0.99573
+  },
+  "limitless|cat:autre": {
+   "n": 299,
+   "gagnes": 299,
+   "prix_moy": 0.9918,
+   "taux_reel": 1.0
   },
   "smarkets|cat:hockey": {
    "n": 7,
@@ -316473,6 +316611,18 @@
    "gagnes": 90,
    "prix_moy": 0.985,
    "taux_reel": 0.98901
+  },
+  "cboe|tranche:>=0.97": {
+   "n": 12,
+   "gagnes": 12,
+   "prix_moy": 0.97076,
+   "taux_reel": 1.0
+  },
+  "cboe|tranche:>=0.975": {
+   "n": 3,
+   "gagnes": 3,
+   "prix_moy": 0.9769,
+   "taux_reel": 1.0
   },
   "delta_inde|cat:crypto": {
    "n": 93,
@@ -316775,22 +316925,22 @@
    "taux_reel": 1.0
   },
   "kalshi|cat:autre": {
-   "n": 699,
-   "gagnes": 685,
+   "n": 707,
+   "gagnes": 693,
    "prix_moy": 0.98157,
-   "taux_reel": 0.97997
+   "taux_reel": 0.9802
   },
   "kalshi|tranche:>=0.985": {
-   "n": 411,
-   "gagnes": 405,
+   "n": 415,
+   "gagnes": 409,
    "prix_moy": 0.98508,
-   "taux_reel": 0.9854
+   "taux_reel": 0.98554
   },
   "kalshi|tranche:>=0.98": {
-   "n": 131,
-   "gagnes": 129,
-   "prix_moy": 0.98041,
-   "taux_reel": 0.98473
+   "n": 137,
+   "gagnes": 135,
+   "prix_moy": 0.98039,
+   "taux_reel": 0.9854
   },
   "aevo|tranche:>=0.975": {
    "n": 3,
@@ -316805,10 +316955,10 @@
    "taux_reel": 1.0
   },
   "kalshi|tranche:>=0.975": {
-   "n": 353,
-   "gagnes": 345,
+   "n": 357,
+   "gagnes": 349,
    "prix_moy": 0.97505,
-   "taux_reel": 0.97734
+   "taux_reel": 0.97759
   },
   "aevo|tranche:>=0.995": {
    "n": 55,
@@ -316817,16 +316967,16 @@
    "taux_reel": 1.0
   },
   "kalshi|cat:météo": {
-   "n": 25,
-   "gagnes": 22,
-   "prix_moy": 0.98,
-   "taux_reel": 0.88
+   "n": 26,
+   "gagnes": 23,
+   "prix_moy": 0.98019,
+   "taux_reel": 0.88462
   },
   "kalshi|cat:politique": {
-   "n": 58,
-   "gagnes": 57,
-   "prix_moy": 0.97934,
-   "taux_reel": 0.98276
+   "n": 59,
+   "gagnes": 58,
+   "prix_moy": 0.97926,
+   "taux_reel": 0.98305
   },
   "kalshi|cat:crypto": {
    "n": 31,
@@ -316835,9 +316985,9 @@
    "taux_reel": 1.0
   },
   "kalshi|cat:combat": {
-   "n": 81,
-   "gagnes": 81,
-   "prix_moy": 0.98148,
+   "n": 85,
+   "gagnes": 85,
+   "prix_moy": 0.98129,
    "taux_reel": 1.0
   },
   "kalshi|tranche:>=0.995": {
@@ -316868,6 +317018,12 @@
    "n": 1,
    "gagnes": 1,
    "prix_moy": 0.98,
+   "taux_reel": 1.0
+  },
+  "cboe|tranche:>=0.985": {
+   "n": 4,
+   "gagnes": 4,
+   "prix_moy": 0.98728,
    "taux_reel": 1.0
   },
   "manifold|tranche:>=0.98": {
@@ -317138,196 +317294,8 @@
  "fraction_kelly": 0.16,
  "pic": 1543.379379620857,
  "dernier_ajust": 40,
- "rejets": 3400,
+ "rejets": 3401,
  "journal": [
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Ankara on November 29, 2026? — 10°C"
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Qatar Grand Prix Winner — Alexander Albon"
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Qatar Grand Prix Winner — Fernando Alonso"
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Qatar Grand Prix Winner — Oliver Bearman"
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Qatar Grand Prix Winner — Gabriel Bortoleto"
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Qatar Grand Prix Winner — Valtteri Bottas"
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Tennessee vs Jacksonville: Player Touchdowns — Chimere Dike "
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Tennessee vs Jacksonville: Player Touchdowns — Elic Ayomanor"
-  },
-  {
-   "quand": "2026-11-29T11:00+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Tennessee vs Jacksonville: Player Touchdowns — Gunnar Helm 2"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] historique illisible : lecture impossible : https://gamma-api.polymarket.com/markets?closed=true&limit=250&offset=2100&order=volumeNum&ascending=false&volume_num_min=5000 (HTTP Error 422: Unknown)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[FICTIF][polymarket] Gagné +0.40 € — Spread: Everton FC (-2.5)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[FICTIF][polymarket] Gagné +0.08 € — Spread: RC Deportivo A Coruña (-1.5)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] favori à 98.0% PERDANT : Will the price of Bitcoin be between $60,000 and $62,000 on November 2"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[smarkets] liste des marchés illisible : lecture impossible : https://api.smarkets.com/v3/markets/180695718,182234524,182121321,182122097,182122106,182122099,182122091,182122104,182122103,182122117,182122113,182140170,182122083,182131695,182132212,182132190,182132186,182132205,182132176,182132228,182132183,182132196,182140165,182132359,182009497,182015416,182015405,182015408,182015396,182015413,182015411,182015418,182015395,182015400,182201315,182121992,182340033,182232558,182116529,182332029/quotes/ (HTTP Error 429: Too Many Requests)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[azuro] liste des marchés illisible : lecture impossible : https://api.onchainfeed.org/api/v1/public/market-manager/games-by-filters?gameState=Prematch&environment=PolygonUSDT&orderBy=startsAt&orderDirection=asc&page=1&perPage=100 (HTTP Error 404: Not Found)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[derive] liste des marchés illisible : lecture impossible : https://api.lyra.finance/public/get_instruments (HTTP Error 521: <none>)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00702000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00703000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00704000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00705000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00706000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00707000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00708000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00709000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00710000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[cboe] résultat illisible pour SPY261119C00711000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "Prise de risque 0.200 -> 0.160 : ses probas étaient trop optimistes"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] rejet (lectures discordantes [0.9735, 0.9735, 0.9765, 0.9785, 0.9735, 0.9735]) : Will Bitcoin reach $64,000 November 23-29?"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will PP win the second-most seats in Madrid in the 2026 Span"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Dota 2: Legends Gaming vs Red John - Game 2 Winner"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Dota 2: Legends Gaming vs Red John (BO3) - Esports Pro Circu"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Dota 2: Team Liquid vs Team Yandex - Game 3 Winner"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Game Handicap: TY (-1.5) vs Team Liquid (+1.5)"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Counter-Strike: HAVU vs BOJONG - Map 2 Winner"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will there be 7+ hurricanes during the Atlantic Hurricane Se"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] rejet (marché fermé) : BTC price today at 3pm EST — $59,600 or above"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] rejet (marché fermé) : BTC price today at 3pm EST — $59,900 or above"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] rejet (marché fermé) : ETH price today at 3pm EST — $1,700 or above"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] rejet (cote relue 0.960, sous le seuil) : Tennessee vs Jacksonville"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] rejet (seulement 3/6 lectures) : New York G vs Indianapolis: Player Touchdowns — Jalin Hyatt "
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] rejet (lectures discordantes [0.96, 0.96, 0.94, 0.94, 0.94, 0.94]) : Baltimore vs Houston: Player Receiving Yards — Ja'Kobi Lane "
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Ankara on November 29, 2026? — 11°C"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Ankara on November 29, 2026? — 13°C"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Ankara on November 29, 2026? — 14°C"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Ankara on November 29, 2026? — 15°C"
-  },
-  {
-   "quand": "2026-11-29T19:06+00:00",
-   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Ankara on November 29, 2026? — 16°C o"
-  },
-  {
-   "quand": "2026-11-30T10:14+00:00",
-   "texte": "[polymarket] historique illisible : lecture impossible : https://gamma-api.polymarket.com/markets?closed=true&limit=250&offset=2100&order=volumeNum&ascending=false&volume_num_min=5000 (HTTP Error 422: Unknown)"
-  },
   {
    "quand": "2026-11-30T10:14+00:00",
    "texte": "[manifold] favori à 97.0% PERDANT : Will Jensen Huang return to NVIDIA CEO before November 30, 2026?"
@@ -319139,53 +319107,241 @@
   {
    "quand": "2026-12-05T14:46+00:00",
    "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Ankara on December 5, 2026? — 3°C"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] historique illisible : lecture impossible : https://gamma-api.polymarket.com/markets?closed=true&limit=250&offset=2100&order=volumeNum&ascending=false&volume_num_min=5000 (HTTP Error 422: Unknown)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[smarkets] liste des marchés illisible : lecture impossible : https://api.smarkets.com/v3/markets/182151068,182151084,182151085,182151086,182151087,182151063,182151061,182151062,182151687,182151688,182151697,182151713,182151714,182151715,182151716,182151692,182151690,182151691,182163225,182163226,182163235,182163251,182163252,182163253,182163254,182163230,182163228,182163229,182163379,182163380,182163389,182163405,182163406,182163407,182163408,182163384,182163382,182163383,182731627,182731628/quotes/ (HTTP Error 429: Too Many Requests)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[azuro] liste des marchés illisible : lecture impossible : https://api.onchainfeed.org/api/v1/public/market-manager/games-by-filters?gameState=Prematch&environment=PolygonUSDT&orderBy=startsAt&orderDirection=asc&page=1&perPage=100 (HTTP Error 404: Not Found)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[derive] liste des marchés illisible : lecture impossible : https://api.lyra.finance/public/get_instruments (HTTP Error 521: <none>)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00702000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00703000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00704000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00705000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00706000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00707000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00708000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00709000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00710000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[cboe] résultat illisible pour SPY261119C00711000 : lecture impossible : https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json (HTTP Error 403: Forbidden)"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Bitcoin (BTC) above on November 5 vs  — BTC above $72,000 / "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Bitcoin (BTC) above on November 5 vs  — BTC above $82,000 / "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Crvena Zvezda vs Inter Club d'Escaldes — Crvena Zvezda / Int"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Crvena Zvezda vs Inter Club d'Escaldes — Inter Club d'Escald"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Bitcoin (BTC) above on November 5 vs  — BTC above $74,000 / "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Bitcoin (BTC) above on November 5 vs  — BTC above $84,000 / "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Bitcoin (BTC) above on November 5 vs  — BTC above $76,000 / "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Bitcoin (BTC) above on November 5 vs  — BTC above $86,000 / "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[sxbet] pas de résultat après 30 jours, abandonné : Bitcoin (BTC) above on November 5 vs  — BTC above $78,000 / "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will \"The Hunger Games: Sunrise on the Reaping\" 3rd Weekend "
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Southern Virginia Knights vs. Western Carolina Catamounts"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Dota 2: PARIVISION vs 1win - Game 1 Winner"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Dota 2: PARIVISION vs 1win - Game 2 Winner"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Counter-Strike: BIG vs SAW (BO3) - ROG Journey Playoffs"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Dota 2: Yellow Submarine vs CyberHero (BO3) - DreamLeague Gr"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middlewe"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Fight to Go the Distance?"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will the highest temperature in Busan be 19°C on December 6?"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will the highest temperature in Beijing be 3°C on December 6"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will the highest temperature in Busan be 17°C on December 6?"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will the highest temperature in Busan be 18°C on December 6?"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[polymarket] ignoré (pas achetable, souvent déjà joué) : Will Elon Musk post 540-559 tweets from December 1 to Decemb"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[limitless] ignoré (pas achetable, souvent déjà joué) : BIG vs SAW"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] rejet (lectures discordantes [0.98, 0.96, 0.98, 0.98, 0.98, 0.98]) : Washington vs Calgary"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Munich on December 5, 2026? — -5°C or"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Munich on December 5, 2026? — -4°C"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Munich on December 5, 2026? — -3°C"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Munich on December 5, 2026? — -2°C"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Highest temperature in Munich on December 5, 2026? — 0°C"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Hero World Challenge Top 5 Finish — Robert MacIntyre"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Hero World Challenge Top 5 Finish — Akshay Bhatia"
+  },
+  {
+   "quand": "2026-12-05T22:02+00:00",
+   "texte": "[gemini] ignoré (pas achetable, souvent déjà joué) : Ohio vs Central Michigan"
   }
  ],
- "passages": 611,
+ "passages": 612,
  "sites": {
   "polymarket": {
-   "marches_vus": 430284,
-   "candidats": 8759,
-   "retenus": 7842,
+   "marches_vus": 430823,
+   "candidats": 8790,
+   "retenus": 7873,
    "rejets": 917,
-   "erreurs": 571,
+   "erreurs": 572,
    "dernier_ok": "2026-10-09T16:50+00:00",
    "historique": 520
   },
   "kalshi": {
-   "marches_vus": 260979,
-   "candidats": 2712,
-   "retenus": 2639,
+   "marches_vus": 261206,
+   "candidats": 2719,
+   "retenus": 2646,
    "rejets": 73,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "manifold": {
-   "marches_vus": 92744,
+   "marches_vus": 92821,
    "candidats": 305,
    "retenus": 304,
    "rejets": 1,
    "erreurs": 4,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 1221
   },
   "limitless": {
-   "marches_vus": 182122,
-   "candidats": 1178,
-   "retenus": 1014,
+   "marches_vus": 182339,
+   "candidats": 1183,
+   "retenus": 1019,
    "rejets": 164,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "gemini": {
-   "marches_vus": 1213706,
-   "candidats": 4666,
-   "retenus": 3997,
-   "rejets": 669,
+   "marches_vus": 1215082,
+   "candidats": 4681,
+   "retenus": 4011,
+   "rejets": 670,
    "erreurs": 3,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "smarkets": {
@@ -319193,26 +319349,26 @@
    "candidats": 4523,
    "retenus": 3139,
    "rejets": 1384,
-   "erreurs": 233,
+   "erreurs": 234,
    "dernier_ok": "2026-12-05T05:47+00:00",
    "historique": 0
   },
   "espn": {
-   "marches_vus": 77629,
+   "marches_vus": 77723,
    "candidats": 62,
    "retenus": 62,
    "rejets": 0,
    "erreurs": 2,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "futuur": {
-   "marches_vus": 147989,
+   "marches_vus": 148080,
    "candidats": 18,
    "retenus": 16,
    "rejets": 2,
    "erreurs": 18,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "azuro": {
@@ -319220,62 +319376,62 @@
    "candidats": 0,
    "retenus": 0,
    "rejets": 0,
-   "erreurs": 138,
+   "erreurs": 139,
    "dernier_ok": "2026-10-26T11:17+00:00",
    "historique": 0
   },
   "deribit": {
-   "marches_vus": 444812,
-   "candidats": 1373,
-   "retenus": 1361,
+   "marches_vus": 445739,
+   "candidats": 1378,
+   "retenus": 1366,
    "rejets": 12,
    "erreurs": 2,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "okx": {
-   "marches_vus": 504605,
-   "candidats": 1541,
-   "retenus": 1518,
+   "marches_vus": 505593,
+   "candidats": 1546,
+   "retenus": 1523,
    "rejets": 23,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "delta_inde": {
-   "marches_vus": 243287,
-   "candidats": 1412,
-   "retenus": 1399,
+   "marches_vus": 243997,
+   "candidats": 1417,
+   "retenus": 1404,
    "rejets": 13,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "gate": {
-   "marches_vus": 359105,
-   "candidats": 1383,
-   "retenus": 1360,
+   "marches_vus": 359858,
+   "candidats": 1388,
+   "retenus": 1365,
    "rejets": 23,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "aevo": {
-   "marches_vus": 512240,
-   "candidats": 1536,
-   "retenus": 1516,
+   "marches_vus": 513315,
+   "candidats": 1541,
+   "retenus": 1521,
    "rejets": 20,
    "erreurs": 2,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "thalex": {
-   "marches_vus": 47735,
-   "candidats": 970,
-   "retenus": 954,
+   "marches_vus": 47849,
+   "candidats": 975,
+   "retenus": 959,
    "rejets": 16,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "derive": {
@@ -319283,7 +319439,7 @@
    "candidats": 122,
    "retenus": 122,
    "rejets": 0,
-   "erreurs": 13414,
+   "erreurs": 13415,
    "dernier_ok": "2026-10-13T17:59+00:00",
    "historique": 0
   },
@@ -319292,41 +319448,41 @@
    "candidats": 2785,
    "retenus": 2729,
    "rejets": 56,
-   "erreurs": 410,
+   "erreurs": 420,
    "dernier_ok": "2026-11-19T16:53+00:00",
    "historique": 0
   },
   "sxbet": {
-   "marches_vus": 103487,
-   "candidats": 242,
-   "retenus": 235,
+   "marches_vus": 103659,
+   "candidats": 244,
+   "retenus": 237,
    "rejets": 7,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "delta_monde": {
-   "marches_vus": 13392,
+   "marches_vus": 13408,
    "candidats": 362,
    "retenus": 353,
    "rejets": 9,
    "erreurs": 0,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   },
   "polymarket_us": {
-   "marches_vus": 708642,
+   "marches_vus": 709837,
    "candidats": 100,
    "retenus": 89,
    "rejets": 11,
    "erreurs": 4,
-   "dernier_ok": "2026-12-05T14:46+00:00",
+   "dernier_ok": "2026-12-05T22:02+00:00",
    "historique": 0
   }
  },
  "dernier_passage": {
-  "debut": "2026-12-05T14:43+00:00",
-  "duree_s": 185
+  "debut": "2026-12-05T22:00+00:00",
+  "duree_s": 121
  },
  "non_achetables": {
   "polymarket|3195606": "2026-12-07T04:59:00+00:00",
@@ -319365,7 +319521,6 @@
   "polymarket_us|ccrc-sptfy-n1-song-us-yr-2026-beauty": "2026-12-17T04:00:00+00:00",
   "polymarket_us|ccrc-sptfy-n1-song-glbl-yr-2026-stupid": "2026-12-17T04:00:00+00:00",
   "polymarket_us|ccrc-sptfy-n1-song-us-yr-2026-hateth": "2026-12-17T04:00:00+00:00",
-  "polymarket|6454853": "2026-12-05T18:00:00+00:00",
   "polymarket_us|ccrc-sptfy-n1-song-us-yr-2026-earrin": "2026-12-17T04:00:00+00:00",
   "polymarket|5727015": "2026-12-17T23:59:00+00:00",
   "polymarket|7429086": "2026-12-06T09:00:00+00:00",
@@ -319385,30 +319540,33 @@
   "polymarket|7574674": "2026-12-12T16:00:00+00:00",
   "gemini|GEMI-GOLF-HER-WIN-20261206-TOMKIM": "2026-12-07T04:00:00+00:00",
   "polymarket|7350059": "2026-12-06T00:00:00+00:00",
-  "limitless|inner-circle-vs-team-resilience-1796337001478": "2026-12-05T18:00:00+00:00",
-  "limitless|yellow-submarine-vs-lgd-gaming-1796337001502": "2026-12-05T18:00:00+00:00",
-  "limitless|team-tidebound-vs-froglings-1796337001519": "2026-12-05T18:00:00+00:00",
-  "limitless|team-yandex-vs-parivision-1796337001542": "2026-12-05T18:30:00+00:00",
-  "polymarket|7397463": "2026-12-05T15:00:00+00:00",
-  "polymarket|7579488": "2026-12-05T16:50:00+00:00",
-  "polymarket|7561441": "2026-12-05T17:00:00+00:00",
-  "polymarket|7425815": "2026-12-05T17:00:00+00:00",
-  "polymarket|7425124": "2026-12-05T17:00:00+00:00",
-  "polymarket|7579077": "2026-12-05T18:00:00+00:00",
-  "polymarket|7566749": "2026-12-05T18:15:00+00:00",
   "polymarket|6241509": "2026-12-09T11:00:00+00:00",
-  "polymarket|7566746": "2026-12-05T15:00:00+00:00",
-  "polymarket|7566747": "2026-12-05T15:00:00+00:00",
   "polymarket|4911214": "2026-12-10T00:00:00+00:00",
-  "limitless|btc-up-or-down-15-min-1796481000": "2026-12-05T14:45:00+00:00",
-  "limitless|eth-up-or-down-15-min-1796481000": "2026-12-05T14:45:00+00:00",
   "limitless|aurora-gaming-vs-team-falcons-map-2-winner-1796401081273": "2026-12-06T10:50:00+00:00",
   "limitless|fnatic-vs-big-1796395501370": "2026-12-06T11:00:00+00:00",
-  "gemini|GEMI-WXHIGH-LTAC-2612052059-LOM1": "2026-12-05T20:59:59+00:00",
-  "gemini|GEMI-WXHIGH-LTAC-2612052059-0TO0": "2026-12-05T20:59:59+00:00",
-  "gemini|GEMI-WXHIGH-LTAC-2612052059-1TO1": "2026-12-05T20:59:59+00:00",
-  "gemini|GEMI-WXHIGH-LTAC-2612052059-2TO2": "2026-12-05T20:59:59+00:00",
-  "gemini|GEMI-WXHIGH-LTAC-2612052059-3TO3": "2026-12-05T20:59:59+00:00"
+  "polymarket|7491730": "2026-12-06T12:00:00+00:00",
+  "polymarket|7279851": "2026-12-07T16:00:00+00:00",
+  "polymarket|7590500": "2026-12-06T00:00:00+00:00",
+  "polymarket|7590498": "2026-12-06T00:00:00+00:00",
+  "polymarket|7590499": "2026-12-06T00:00:00+00:00",
+  "polymarket|7608278": "2026-12-06T00:00:00+00:00",
+  "polymarket|7590510": "2026-12-06T00:00:00+00:00",
+  "polymarket|7567687": "2026-12-06T04:59:59.999000+00:00",
+  "polymarket|7567688": "2026-12-06T04:59:59.999000+00:00",
+  "polymarket|7570800": "2026-12-06T12:00:00+00:00",
+  "polymarket|7570715": "2026-12-06T12:00:00+00:00",
+  "polymarket|7570798": "2026-12-06T12:00:00+00:00",
+  "polymarket|7570799": "2026-12-06T12:00:00+00:00",
+  "polymarket|7411795": "2026-12-08T17:00:00+00:00",
+  "limitless|big-vs-saw-1796485500667": "2026-12-06T18:00:00+00:00",
+  "gemini|GEMI-WXHIGH-EDDM-2612052259-LOM5": "2026-12-05T22:59:59+00:00",
+  "gemini|GEMI-WXHIGH-EDDM-2612052259-M4TOM4": "2026-12-05T22:59:59+00:00",
+  "gemini|GEMI-WXHIGH-EDDM-2612052259-M3TOM3": "2026-12-05T22:59:59+00:00",
+  "gemini|GEMI-WXHIGH-EDDM-2612052259-M2TOM2": "2026-12-05T22:59:59+00:00",
+  "gemini|GEMI-WXHIGH-EDDM-2612052259-0TO0": "2026-12-05T22:59:59+00:00",
+  "gemini|GEMI-GOLF-HER-T5-20261206-MACINTYRE": "2026-12-07T04:00:00+00:00",
+  "gemini|GEMI-GOLF-HER-T5-20261206-BHATIA": "2026-12-07T04:00:00+00:00",
+  "gemini|GEMI-NCAAM-2612052000-OHIO-CMU-M-CMU": "2026-12-07T20:00:00+00:00"
  },
  "historique": [
   {
@@ -340585,7 +340743,7 @@
  "curseurs": {
   "polymarket": 2100,
   "kalshi": 0,
-  "manifold": 158048,
+  "manifold": 159000,
   "limitless": 0,
   "gemini": 0,
   "smarkets": 0,
